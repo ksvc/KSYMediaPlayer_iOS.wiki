@@ -6,7 +6,7 @@ reload功能可以实现在不销毁播放器的情况下，重新启动拉流�
       
 **方法：**  
 
-&#160; &#160; &#160; &#160;[reload](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/reload:)
+&#160; &#160; &#160; &#160;[reload](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/reload:is_flush:)
 
 **示例代码：**  
    
