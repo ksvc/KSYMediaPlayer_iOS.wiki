@@ -4,7 +4,7 @@
 |名称|下载路径|ipa size| iOS要求|
 | :---: | :---:|:---:|:---:|
 |直播SDK静态库| framework/live/KSYMediaPlayer.framework|2.9M| 7.0及以上|
-|直播SDK动态库| framework/live/KSYMediaPlayerDy.framework|3.6M| 8.0及以上|
+|直播SDK动态库| framework/live/KSYMediaPlayerDy.framework|3.5M| 8.0及以上|
 
 ### 优缺点
 * 静态库体积更小，直播SDK对ipa的影响只有2.9M
