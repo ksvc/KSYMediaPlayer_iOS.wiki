@@ -1,6 +1,8 @@
 ## 如何使用动态库?
 ### 下载framework
+
 |名称|下载路径|ipa size| iOS要求|
+| :---: | :---:|:---:|:---:|
 |直播SDK静态库| framework/live/KSYMediaPlayer.framework|2.9M| 7.0及以上|
 |直播SDK动态库| framework/live/KSYMediaPlayerDy.framework|3.6M| 8.0及以上|
 
