@@ -1,6 +1,6 @@
 ## 如何正确处理AVAudioSession?
 ### 播放器音频操作
-当每次点击开播时，active AVAudioSession操作：
+当每次点击开播时，播放器会自动做active AVAudioSession操作：
 <pre>
 NSError *error = nil;
 [[AVAudioSession sharedInstance] setCategory:AVAudioSessionCategoryPlayback error:&error]；
@@ -13,10 +13,12 @@ NSError *error = nil;
  2. 音乐播放器切后台继续播放；
  3. 集成金山播放器的APP启动；
  4. APP开始直播或者点播流，此时active AVAudioSession，后台第三方音乐播放器暂停；
- 5. APP停止播放；
+ 5. APP停止播放，后续在APP内持续操作过程中音乐播放器没有声音播出；
  6. 切到第三方音乐播放器主动点播播放，开始播放音乐。
 
-如果希望第6步无需人工操作，需要在用户停止金山播放时，主动AVAudioSession deactive:
+如果希望更改第5、6步现象为：当APP停止播放后，第三方音乐播放器立即回到音乐播放状态。需要APP开发做如下操作：
+
+在用户点击播放器stop操作，或者播放器finish通知里面，主动执行deactive AVAudioSession操作:
 <pre>
 NSError *error = nil;
     [[AVAudioSession sharedInstance]setActive:NO withOptions:AVAudioSessionSetActiveOptionNotifyOthersOnDeactivation error:&error];
