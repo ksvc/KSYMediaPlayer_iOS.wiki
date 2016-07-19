@@ -21,10 +21,10 @@ NSError *error = nil;
 在用户点击播放器stop操作，或者播放器finish通知里面，主动执行deactive AVAudioSession操作:
 <pre>
 NSError *error = nil;
-    [[AVAudioSession sharedInstance]setActive:NO withOptions:AVAudioSessionSetActiveOptionNotifyOthersOnDeactivation error:&error];
+[[AVAudioSession sharedInstance]setActive:NO withOptions:AVAudioSessionSetActiveOptionNotifyOthersOnDeactivation error:&error];
 </pre>
-**WARNING**
-如果deactive AVAudioSession时不携带AVAudioSessionSetActiveOptionNotifyOthersOnDeactivation选项，仍然不能将之前打断的音乐APP重新激活起来。
+
+> 如果deactive AVAudioSession时不携带AVAudioSessionSetActiveOptionNotifyOthersOnDeactivation选项，仍然不能将之前打断的音乐APP重新激活起来。
 
 ### 播放过程中操作AVAudioSession
 
