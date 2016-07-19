@@ -26,6 +26,15 @@ NSError *error = nil;
 
 > 如果deactive AVAudioSession时不携带AVAudioSessionSetActiveOptionNotifyOthersOnDeactivation选项，仍然不能将之前打断的音乐APP重新激活起来。
 
+### mix播放
+当希望当前的直播/点播音频声音和后台音乐播放声音mix播放，请设置播放器bInterruptOtherAudio接口：
+<pre>
+KSYMoviePlayerController *player;
+player.bInterruptOtherAudio = NO;
+[player prepareToPlay];
+</pre>
+bInterruptOtherAudio接口在播放过程中可以动态生效，但是建议在prepareToPlay调用前设置。
+
 ### 播放过程中操作AVAudioSession
 
 当使用播放器播放直播或者点播流时，调用第三方播放器播放语言信息后，可能出现以下log:
