@@ -1,20 +1,18 @@
-### DEBUG信息说明
-
-#### 获取版本号
+### 获取版本号
 
 调用播放器方法[getVersion](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/getVersion)获得当前的版本信息
 ```
 [_player getVersion];
 ```
 
-#### 获取服务器地址
+### 获取服务器地址
 
 调用播放器属性[serverAddress](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/serverAddress)获取播放文件所在的服务器地址
 ```
 [_player serverAddress];
 ```
 
-#### 获取http DNS解析时间
+### 获取http DNS解析时间
 
 调用播放器方法[getMetadata](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/getMetadata)后，通过查询kKSYPLYHttpAnalyzeDns关键字获得DNS解析时间
 ```
@@ -23,7 +21,7 @@ NSDictionary *meta = [_player getMetadata];
 ```
 _只对http协议播放有效，其它协议的播放获取到的值为NULL_
 
-#### 获取http服务器链接时间
+### 获取http服务器链接时间
 
 调用播放器方法[getMetadata](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/getMetadata)后，通过查询kKSYPLYHttpConnectTime关键字获得服务器连接时间
 ```
@@ -32,7 +30,7 @@ NSDictionary *meta = [_player getMetadata];
 ```
 _只对http协议播放有效，其它协议的播放获取到的值为NULL_
 
-#### 获取首个http包接收时间
+### 获取首个http包接收时间
 
 调用播放器方法[getMetadata](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/getMetadata)后，通过查询kKSYPLYHttpFirstDataTime关键字获得客户端接收到的首个http数据包时间
 ```
@@ -41,7 +39,7 @@ NSDictionary *meta = [_player getMetadata];
 ```
 _只对http协议播放有效，其它协议的播放获取到的值为NULL_
 
-#### 获取视频的宽高信息
+### 获取视频的宽高信息
 
 监听到[MPMovieNaturalSizeAvailableNotification](消息通知)通知后，调用播放器属性[naturalSize](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/naturalSize)查询视频的宽高信息
 ```
@@ -49,61 +47,97 @@ _player.naturalSize.width;
 _player.naturalSize.height;
 ```
 
-#### 获取首个视频帧的出现时间
+### 获取首个视频帧的出现时间
 
 播放出首个视频画面时，会发送[MPMoviePlayerFirstVideoFrameRenderedNotification](消息通知)通知，用监听到该消息时的时间减去调用prepareToPlay方法时的时间，得到的差值即为首个视频帧的出现时间
+```
+//记录调用prepareToPlay方法时的时间
+prepared_time = (long long int)([self getCurrentTime] * 1000);
+[_player prepareToPlay];
 
-#### 获取首个音频帧的出现时间
+//监听到MPMoviePlayerFirstVideoFrameRenderedNotification通知时，用当前时间减去prepared_time，差值即为首个视频帧的出现时间
+if (MPMoviePlayerFirstVideoFrameRenderedNotification == notify.name)
+{
+  fvr_costtime = (int)((long long int)([self getCurrentTime] * 1000) - prepared_time);
+  NSLog(@"first video frame show, cost time : %dms!\n", fvr_costtime);
+}
+```
+
+### 获取首个音频帧的出现时间
 
 播放出首个音频帧时，会发送[MPMoviePlayerFirstAudioFrameRenderedNotification](消息通知)通知，用监听到该消息时的时间减去调用prepareToPlay方法时的时间，得到的差值即为首个音频帧的出现时间
+```
+//记录调用prepareToPlay方法时的时间
+prepared_time = (long long int)([self getCurrentTime] * 1000);
+[_player prepareToPlay];
 
-#### 获取播放时间
+//监听到MPMoviePlayerFirstAudioFrameRenderedNotification通知时，用当前时间减去prepared_time，即为首个视频帧的出现时间
+if (MPMoviePlayerFirstAudioFrameRenderedNotification == notify.name)
+{
+  far_costtime = (int)((long long int)([self getCurrentTime] * 1000) - prepared_time);
+  NSLog(@"first audio frame render, cost time : %dms!\n", far_costtime);
+}
+```
+
+### 获取播放时间
 
 调用播放器属性[currentPlaybackTime](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Protocols/KSYMediaPlayback.html#//api/name/currentPlaybackTime)获取当前播放时间
 ```
 _player.currentPlaybackTime;
 ```
 
-#### 获取可播放长度
+### 获取可播放长度
 
 调用播放器属性[playableDuration](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/playableDuration)获取当前播放文件的总时长
 ```
 _player.playableDuration;
 ```
 
-#### 获取节目总时长
+### 获取节目总时长
 
 调用播放器属性[duration](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/duration)获取当前播放文件的总时长
 ```
 _player.duration;
 ```
 
-#### 获取卡顿次数
+### 获取卡顿次数
 
 调用播放器属性[bufferEmptyCount](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/bufferEmptyCount)获取从开始播放到现在缓冲的次数
 ```
 _player.bufferEmptyCount;
 ```
 
-#### 获取卡顿总时长
+### 获取卡顿总时长
 
 调用播放器属性[bufferEmptyDuration](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/bufferEmptyDuration)获取从开始播放到现在每次缓冲的时间和
 ```
 _player.bufferEmptyDuration;
 ```
 
-#### 获取最大缓冲时长
+### 获取最大缓冲时长
 
 调用播放器属性[bufferTimeMax](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/bufferTimeMax)获取允许的最大缓冲时长
 ```
 _player.bufferTimeMax;
 ```
 
-#### 获取当前的下载速率
+### 获取当前的下载速率
 
 播放器中没有直接提供获取当前下载速率的方法，但是提供了获取当前下载数据大小的属性[readSize](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/readSize)(单位是Byte)，通过前后两次获取该属性值，用两次的差值除以时间差，即可得到当前的下载速率
+```
+// 播放中，时间点1
+NSTimeInterval mTime1 = [self getCurrentTime];
+double mflowSize1 = [_player readSize];
 
-#### 获取QOS信息
+// 播放中，当前时间，大于时间点1
+NSTimeInterval mTime2 = [self getCurrentTime];
+double mflowSize2 = [_player readSize];
+
+// 下载速率
+float realBitrate = (mflowSize2 - mflowSize1) / (mTime2 - mTime1);
+```
+
+### 获取QOS信息
 
 调用播放器属性[qosInfo](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/qosInfo)即可获得播放的Qos信息，其中的具体含义可以查看[KSYQosInfo](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYQosInfo.html)
 ```
