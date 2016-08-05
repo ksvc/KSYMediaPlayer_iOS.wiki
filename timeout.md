@@ -9,7 +9,7 @@
 * readTimeout,拉流超时时间，默认值是30秒
 
 #### 2. 错误码
-具体错误码请见： [KSYMPErrorCode](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Constants/KSYMPErrorCode.html）
+具体错误码请见：[KSYMPErrorCode](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Constants/KSYMPErrorCode.html)
 
 |KSYMPErrorCode|Value|含义|
 | :---: | :---:|:---:|
@@ -18,6 +18,7 @@
 
 #### 3. prepareTimeout
 不同的CDN厂商处理拉流请求是不一样的，当从金山云CDN节点拉取直播流时，如果流名不存在，HTTP请求行为并不会返回404，而是200。并且需要耗时10秒左右。如果设置正确的prepareTimeout参数，可以尽快返回。
+
 假设访问不存在的流名时，金山云CDN10秒后返回200 HTTP code。此时播放器finish时携带的errorCode
 * prepareTimeout小余10秒
 当CDN未返回200 HTTP CODE时，已经命中播放器超时逻辑，此时返回[KSYMPErrorCodeFileIOError](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Constants/KSYMPErrorCode.html)错误码
