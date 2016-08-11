@@ -150,3 +150,20 @@ KSYQosInfo *info = _player.qosInfo;
 
 当前缓冲了多少视频时长(单位为毫秒)
 * info.videoBufferTimeLength
+
+#### 缓冲size
+当前缓冲了多少音频数据(单位为bytes)
+* info.audioTotalDataSize
+
+当前缓冲了多少视频数据(单位为bytes)
+* info.videoBufferByteLength
+
+#### 下载数据size
+从开播到现在，总共下载了多少音频数据(单位为bytes)
+* info.audioTotalDataSize
+
+从开播到现在，总共下载了多少音频数据(单位为bytes)
+* info.videoTotalDataSize
+
+从开播到现在，总共下载了多少数据(单位为bytes),包括音频、视频。
+* info.totalDataSize
