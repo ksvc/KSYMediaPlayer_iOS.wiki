@@ -143,3 +143,10 @@ float realBitrate = (mflowSize2 - mflowSize1) / (mTime2 - mTime1);
 ```
 KSYQosInfo *info = _player.qosInfo;
 ```
+
+#### 缓冲时长
+当前缓冲了多少音频时长(单位为毫秒)
+* info.audioBufferTimeLength
+
+当前缓冲了多少视频时长(单位为毫秒)
+* info.videoBufferTimeLength
