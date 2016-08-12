@@ -41,6 +41,18 @@
 ***一些小经验：***
 > 主播网络切换时，主播端会进行断流重连，重新连上并推流取决于主播端的网络。为了兼容该场景，建议直播时设置较大的readTimeout阈值，比如20秒或者30秒。
 
+***特殊情况：***  
+因为CDN会对长时间不活动的连接进行清除，而金山云CDN对长时间不活动的判定时间为30秒，所以如果readTimeout设置超过30秒时会有以下特殊情况：  
+* 主播端停止或断流时间超过30秒；  
+播放器会在30秒后产生MPMoviePlayerPlaybackDidFinishNotification通知，播放结束，参见[结束原因](../结束原因)；  
+* 播放器所在网络异常超过30秒，且小于设置的readTimeout超时时间，之后恢复；  
+播放器会在网络恢复后播放一定量的残余数据，之后产生MPMoviePlayerPlaybackDidFinishNotification通知，播放结束，参见[结束原因](../结束原因)；  
+* 播放器所在网络异常时间超过readTimeout设置的超时时间；  
+播放器会在到达设置的超时时间后产生MPMoviePlayerPlaybackDidFinishNotification通知，播放结束，参见[结束原因](../结束原因)；  
+* 播放器切换到后台，一定时间后重新切换到前台；  
+如果APP拥有后台播放音频的权限，则不会对播放产生影响；  
+如果APP没有后台权限，因为系统会在大约20秒左右后将APP的网络连接中断，此时与网络异常相似，在大约50秒后切到前台会播放一定数量的残余数据后产生MPMoviePlayerPlaybackDidFinishNotification通知；  
+
 ***备注***
 
 举例CDN版本为2016年8月5日版本，后续CDN会提供4xx/5xx返回码。
