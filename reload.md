@@ -7,11 +7,11 @@ reload功能可以实现在不销毁播放器的情况下，重新启动拉流�
 * 接收到[MPMoviePlayerSuggestReloadNotification](消息通知)消息时，可以主动调用 
       
 #### 方法
-[- (void)reload:(NSURL *)aUrl is_flush:(bool)is_flush](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/reload:is_flush:)
+[- (void)reload:(NSURL *)aUrl flush:(bool)flush](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/reload:flush:)
 
 #### 示例代码
 ```
 if (_player) {
-   [_player reload:_reloadUrl is_flush:FALSE];
+   [_player reload:_reloadUrl flush:FALSE];
 }
 ```
