@@ -76,7 +76,7 @@
 
 > 以上为http流的状态，rtmp流在切换后台导致播放结束时都是-1004错误码  
 
-播放结束是指SDK产生MPMoviePlayerPlaybackDidFinishNotification通知，同时不z再继续播放视频，参见[结束原因](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/%E7%BB%93%E6%9D%9F%E5%8E%9F%E5%9B%A0)；  
+播放结束是指SDK产生MPMoviePlayerPlaybackDidFinishNotification通知，同时不再继续播放视频，参见[结束原因](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/%E7%BB%93%E6%9D%9F%E5%8E%9F%E5%9B%A0)；  
 
-##### 6 反馈
+#### 6. 反馈
 请将问题提供至issues: <https://github.com/ksvc/KSYMediaPlayer_iOS/issues>
