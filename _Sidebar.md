@@ -15,7 +15,7 @@
 * 细节说明
    * [[声音相关|audiosession]]
    * [[超时说明|timeout]]
-   * [[网络切换|networkchange]]
+   * [[网络切换|网络变化]]
 
 ## 高级功能
 * [[reload|reload]]
