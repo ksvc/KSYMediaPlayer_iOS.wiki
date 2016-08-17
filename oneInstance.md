@@ -4,13 +4,14 @@
 支持使用一个实例进行多次播放，不需要在每次播放都创建新的播放器实例
 
 #### 使用方法
-1. 停止当前播放时使用reset方法，不要使用stop方法
-2. 调用setUrl方法设置下一次的播放地址
-3. 调用prepareToPlay方法开始播放
+1. 停止当前播放时使用[reset](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/reset)方法，不要使用[stop](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Protocols/KSYMediaPlayback.html#//api/name/stop)方法
+2. 调用[setUrl](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/setUrl:)方法设置下一次的播放地址
+3. 调用[prepareToPlay](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Protocols/KSYMediaPlayback.html#//api/name/prepareToPlay)方法开始播放
 
 #### 说明
-* 如果需要销毁播放器实例，请在停止播放时使用stop方法，或者在调用reset方法后再次调用stop
-* 可以在调用prepareToPlay方法前，修改下一次的播放器配置，下次播放即生效
+* 如果需要销毁播放器实例，请在停止播放时使用[stop](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Protocols/KSYMediaPlayback.html#//api/name/stop)方法，或者在调用[reset](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/reset)方法后再次调用[stop](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Protocols/KSYMediaPlayback.html#//api/name/stop)
+* 可以在调用[prepareToPlay](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Protocols/KSYMediaPlayback.html#//api/name/prepareToPlay)方法前，修改下一次的播放器配置，下次播放即生效
+* 使用一个实例进行多次播放时，每次播放都会发送播放过程中的[消息通知](消息通知)
 
 #### 示例代码
 ```
