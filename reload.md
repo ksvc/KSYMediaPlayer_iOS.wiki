@@ -9,6 +9,9 @@ reload功能可以实现在不销毁播放器的情况下，重新启动拉流�
 #### 方法
 [- (void)reload:(NSURL *)aUrl flush:(bool)flush](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/reload:flush:)
 
+#### 注意事项
+该方法通常用于直播场景，点播播放建议使用[点播续播](点播续播)来完成重新加载的功能，直接使用该接口会从头开始播放
+ 
 #### 示例代码
 ```
 if (_player) {
