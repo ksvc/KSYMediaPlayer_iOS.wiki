@@ -7,11 +7,19 @@ reload功能可以实现在不销毁播放器的情况下，重新启动拉流�
 * 接收到[MPMoviePlayerSuggestReloadNotification](消息通知)消息时，可以主动调用 
       
 #### 方法
-* [- (void)reload:(NSURL *)aUrl](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/reload:)  
+##### [- (void)reload:(NSURL *)aUrl](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/reload:)  
+* 对是否清除缓冲区及加载模式无要求的情况下，建议使用该方法
+* 该方法默认清除上一次播放的缓冲区
+* 该方法默认采用的加载方式为MPMovieReloadMode_Fast
 
-* [- (void)reload:(NSURL *)aUrl flush:(bool)flush](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/reload:flush:)
-  
-* [- (void)reload:(NSURL *)aUrl flush:(bool)flush mode:(MPMovieReloadMode)mode](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/reload:flush:mode:)
+##### [- (void)reload:(NSURL *)aUrl flush:(bool)flush](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/reload:flush:)
+* 对是否清除缓冲区有不同要求的情况下，建议使用该方法
+* 如果reload前后的播放地址相同，建议将flush参数设置为NO，这样不清除缓冲区，可起到继续播放的效果；如果reload前后播放地址不同，建议将flush参数设置为YES，防止播放下个节目时出现上个节目的画面；APP开发可根据实际需要自行选择
+* 该方法默认采用的加载方式为MPMovieReloadMode_Fast
+
+##### [- (void)reload:(NSURL *)aUrl flush:(bool)flush mode:(MPMovieReloadMode)mode](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/reload:flush:mode:)  
+* APP开发可根据实际情况自行选择reload时是否清除缓冲区以及加载模式
+* 当APP监听到MPMoviePlayerSuggestReloadNotification通知时，请务必调用此方法，并将Mode设置为[MPMovieReloadMode_Accurate](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Constants/MPMovieReloadMode.html)重新加载码流
 
 #### 注意事项
 该方法通常用于直播场景，点播播放建议使用[点播续播](点播续播)来完成重新加载的功能，直接使用该方法会从头开始播放
