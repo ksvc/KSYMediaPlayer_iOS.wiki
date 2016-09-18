@@ -1,1 +1,0 @@
-[API接口速查](http://ksvc.github.io/KSYMediaPlayer_iOS/html/index.html)
