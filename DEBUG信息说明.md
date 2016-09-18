@@ -167,3 +167,10 @@ KSYQosInfo *info = _player.qosInfo;
 
 从开播到现在，总共下载了多少数据(单位为bytes),包括音频、视频。
 * info.totalDataSize
+
+#### 帧率
+解码帧率，每秒钟从原始数据解码出来的图像的帧数
+* info.videoDecodeFPS
+
+显示帧率，每秒钟显示渲染的图像的帧数
+* info.videoRefreshFPS
