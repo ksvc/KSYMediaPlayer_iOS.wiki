@@ -32,4 +32,4 @@
 
 ## [[DEBUG信息说明|DEBUG信息说明]]
 ## [[常见问题|常见问题]]
-## [[API接口速查|API接口速查]]
+## [[API接口速查|http://ksvc.github.io/KSYMediaPlayer_iOS/html/index.html]]
