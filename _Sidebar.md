@@ -19,7 +19,7 @@
 
 ## 高级功能
 * [[reload|reload]]
-* [[点播续播|continuedBroadcastingOnDemand]]
+* [[点播续播|continuedPlayOnDemand]]
 * [[画面旋转|rotate]]
 * [[静音与画面隐藏|muteAndHidePicture]]
 * [[后台音频播放|background]]
@@ -30,6 +30,6 @@
 * [[文件格式探测|prober]]
 * [[动态库|dylib]]
 
-## [[DEBUG信息说明| debugInfo]]
+## [[DEBUG信息说明|debugInfo]]
 ## [[常见问题|commonProblems]]
 ## [[API接口速查|http://ksvc.github.io/KSYMediaPlayer_iOS/html/index.html]]
