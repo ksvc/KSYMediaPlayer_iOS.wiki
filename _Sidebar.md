@@ -8,7 +8,7 @@
 * [[解码方式|decoding]]
 * [[播放状态|playStatus]]
 * [[加载状态|loadStatus]]
-* [[结束原因|endingReason]]
+* [[结束原因|finishReason]]
 * [[错误码|errorCode]]
 * [[消息通知|notification]]
 * [[使用一个实例进行多次播放|oneInstance]]
