@@ -26,3 +26,22 @@
 
 如果不执行上述操作，那么在提交app store的时候，可能会出现ITMS-90087, ITMS-90209, ITMS-90125错误。
 
+### 备注
+从v1.8.1版本开始，我们已经在动态库中为您移除了i386和x86_64两个平台  
+
+如果需要以上两个平台的动态库，请您移步[https://github.com/ksvc/KSYLive_iOS](https://github.com/ksvc/KSYLive_iOS)  
+
+下载工程后，进入releaseFramework文件夹，打开release-libKSYLive.sh脚本，找到如下4行并删除
+```
+if [ $2 == "dynamic" ]; then
+    lipo ${OUT_F}/${TARG} -remove i386 -output ${OUT_F}/${TARG}
+    lipo ${OUT_F}/${TARG} -remove x86_64 -output ${OUT_F}/${TARG}
+fi
+```
+之后运行脚本
+```
+./release-libKSYLive.sh KSYMediaPlayer lite[或vod] dy
+```
+运行完成后，即可在../framework/文件夹中看到KSYMediaPlayerDy.framework，其中包含了arm64、armv7、armi386、armx86_64四个平台。
+
+
