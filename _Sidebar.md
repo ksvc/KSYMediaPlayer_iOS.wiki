@@ -13,7 +13,7 @@
 * [[消息通知|notification]]
 * [[使用一个实例进行多次播放|oneInstance]]
 * 细节说明
-   * [[声音相关|audiosession]]
+   * [[声音相关|audioSession]]
    * [[超时说明|timeout]]
    * [[网络切换|networkChange]]
 
