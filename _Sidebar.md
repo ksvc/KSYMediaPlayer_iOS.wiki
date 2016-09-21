@@ -5,7 +5,7 @@
 ## 播放说明
 * [[播放器配置|playerConfiguration]]
 * [[缩放模式|contentMode]]
-* [[解码方式|decoding]]
+* [[解码方式|decoderMode]]
 * [[播放状态|playStatus]]
 * [[加载状态|loadStatus]]
 * [[结束原因|finishReason]]
