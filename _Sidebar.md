@@ -23,7 +23,7 @@
 * [[画面旋转|rotate]]
 * [[静音与画面隐藏|muteAndHidePicture]]
 * [[后台音频播放|background]]
-* [[调节音量|volumeAdjustment]]
+* [[调节音量|volume]]
 * [[截图|shotScreen]]
 * [[循环播放|loop]]
 * [[原始音视频数据获取|gettingOriginalStreamData]]
