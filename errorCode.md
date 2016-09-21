@@ -22,9 +22,9 @@
 |KSYMPErrorCodeInvalidData|-10011|无效的媒体数据|
 |KSYMPErrorCodeUnsupportVideoCodec|-10012|不支持的视频编码类型|
 |KSYMPErrorCodeUnsupportAudioCodec|-10013|不支持的音频编码类型|
-|KSYMPErrorCodeVideoDecodeFailed|-10016|视频解码失败|
-|KSYMPErrorCodeAudioDecodeFailed|-10017|音频解码失败|
-|KSYMPErrorCode3xxOverFlow|-10018|多次3xx跳转|
+|KSYMPErrorCodeVideoDecodeFailed|-10014|视频解码失败|
+|KSYMPErrorCodeAudioDecodeFailed|-10015|音频解码失败|
+|KSYMPErrorCode3xxOverFlow|-10016|多次3xx跳转|
 
 也可以通过参考API文档中[KSYMPErrorCode](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Constants/KSYMPErrorCode.html)定义
 
