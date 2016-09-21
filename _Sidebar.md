@@ -27,7 +27,7 @@
 * [[截图|shotScreen]]
 * [[循环播放|loop]]
 * [[原始音视频数据获取|rawData]]
-* [[文件格式探测|Prober]]
+* [[文件格式探测|prober]]
 * [[动态库|dylib]]
 
 ## [[DEBUG信息说明| debugInfo]]
