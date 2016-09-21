@@ -26,8 +26,8 @@
 * [[调节音量|volume]]
 * [[截图|shotScreen]]
 * [[循环播放|loop]]
-* [[原始音视频数据获取|gettingOriginalStreamData]]
-* [[文件格式探测|fileProber]]
+* [[原始音视频数据获取|rawData]]
+* [[文件格式探测|Prober]]
 * [[动态库|dylib]]
 
 ## [[DEBUG信息说明| debugInfo]]
