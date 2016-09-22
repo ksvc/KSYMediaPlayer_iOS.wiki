@@ -49,7 +49,7 @@
 	
 3. 设置监听  
    
-   当前SDK提供了多个Notificaton监听，具体可参考[消息通知](消息通知)
+   当前SDK提供了多个Notificaton监听，具体可参考[消息通知](notification)
   
    ```
    [[NSNotificationCenter defaultCenter]addObserver:self
