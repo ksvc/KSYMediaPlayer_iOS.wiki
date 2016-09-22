@@ -45,7 +45,7 @@ MPMediaPlaybackIsPreparedToPlayDidChangeNotification
 
 #### 4. 开始/结束缓冲的通知
 * 当播放器进入/退出缓冲状态时，都会发送MPMoviePlayerLoadStateDidChangeNotification通知  
-* 接收到MPMoviePlayerLoadStateDidChangeNotification通知后，应通过[loadState](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/loadState)属性(只读)获取当前的[加载状态](loadStatus)；  
+* 接收到MPMoviePlayerLoadStateDidChangeNotification通知后，应通过[loadState](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/loadState)属性(只读)获取当前的[加载状态](loadState)；  
 * 具体代码如下：
 ```
 if (MPMoviePlayerLoadStateDidChangeNotification ==  notify.name) {
