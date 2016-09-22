@@ -11,7 +11,7 @@
  5. 短时间断网后又重连上
 
 ### 处理方法
-* 在1、2、3这三种情况下，由于网络发生了变换，播放SDK内部拉流使用的原有连接失效，此时画面停止，如果不及时通知播放器采取重连机制，则播放SDK会一直等待读超时(具体时间可通过[setTimeout](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/setTimeout:readTimeout:)配置)后上报播放结束。建议APP检测到网络发生以上情况时，立刻触发播放器立刻进行重连，提升用户体验
+* 在1、2、3这三种情况下，由于网络发生了变换，播放SDK内部拉流使用的原有连接失效，此时画面停止，如果不及时通知播放器采取重连机制，则播放SDK会一直等待读超时(具体时间可通过[setTimeout](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/setTimeout:readTimeout:)配置)后上报播放结束。建议APP检测到网络发生以上情况时，立刻触发播放器立刻进行重连，提升用户体验
 
 * 第4种情况，开始播放时使用的是3G/4G，打开wifi后，由于没有关闭3G/4G，此时播放正常，也就是在这种情况下，播放SDK依然使用的是3G/4G的网络。如果APP不希望用户由此产生高额的流量费用，建议及时触发播放器进行重连
 
@@ -22,4 +22,4 @@
 直播场景下可直接使用[reload](reload)方法进行重连
 
 #### 点播
-在点播场景下，重连后应从切换网络前停止播放的时间点开始播放，此时建议通过[一个播放实例](oneInstance)使用[点播续播](点播续播)功能来完成重连
+在点播场景下，重连后应从切换网络前停止播放的时间点开始播放，此时建议通过[一个播放实例](oneInstance)使用[点播续播](continuedBroadcastingOnDemand)功能来完成重连
