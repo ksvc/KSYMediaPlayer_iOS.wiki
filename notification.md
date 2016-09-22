@@ -11,7 +11,7 @@
 #### MPMoviePlayerPlaybackDidFinishNotification
   
 * 正常播放结束或者因为错误播放失败时发送此通知
-* userInfo字典中，关键字MPMoviePlayerPlaybackDidFinishReasonUserInfoKey指明了具体的结束原因，详细可参考[MPMovieFinishReason](endingReason)
+* userInfo字典中，关键字MPMoviePlayerPlaybackDidFinishReasonUserInfoKey指明了具体的结束原因，详细可参考[MPMovieFinishReason](finishReason)
 * 当结束原因为MPMovieFinishReasonPlaybackError时，userInfo字典中的关键字error指明了具体的错误码，详细可参考[错误码](errorCode)
 
 #### MPMoviePlayerLoadStateDidChangeNotification
