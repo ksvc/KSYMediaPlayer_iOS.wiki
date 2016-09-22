@@ -9,7 +9,7 @@
 * readTimeout,拉流超时时间，默认值是30秒
 
 #### 2. 错误码
-具体错误码请见：[KSYMPErrorCode](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Constants/KSYMPErrorCode.html)
+具体错误码请见：[KSYMPErrorCode](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/KSYMPErrorCode.html)
 
 |KSYMPErrorCode|Value|含义|
 | :---: | :---|:---|
