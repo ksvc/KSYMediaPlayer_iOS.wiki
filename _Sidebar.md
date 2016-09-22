@@ -7,7 +7,7 @@
 * [[缩放模式|contentMode]]
 * [[解码方式|decoderMode]]
 * [[播放状态|playStatus]]
-* [[加载状态|loadStatus]]
+* [[加载状态|loadState]]
 * [[结束原因|finishReason]]
 * [[错误码|errorCode]]
 * [[消息通知|notification]]
