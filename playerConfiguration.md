@@ -3,8 +3,7 @@ KSYMediaplayer中汇集了一系列配置播放器的属性，包含：
 
 |        属性/方法    	 |       功能      |       说明    |
 |:------------------:|:---------------:|:-----------------|
-|[shouldAutoplay]
-(https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/shouldAutoplay)|播放视频时是否需要自动播放|默认值是YES|
+|[shouldAutoplay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/shouldAutoplay)|播放视频时是否需要自动播放|默认值是YES|
 |[shouldEnableVideoPostProcessing](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/shouldEnableVideoPostProcessing)|是否开启视频后处理|默认值是NO|
 |[videoDecoderMode](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/videoDecoderMode)|配置视频解码方式|默认值是MPMovieVideoDecoderMode_AUTO|
 |[shouldLoop](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/shouldLoop)|是否循环播放|只对点播生效，默认值是NO|
