@@ -24,7 +24,7 @@ typedef NS_ENUM(NSInteger, MPMoviePlaybackState) {
 * MPMoviePlaybackStateSeekingBackward - 向后seeking中 
   
 #### 说明
-* 通过[playbackState](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/playbackState)属性(只读)获取当前播放状态
+* 通过[playbackState](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/playbackState)属性(只读)获取当前播放状态
 * 当接收到MPMoviePlayerPlaybackDidFinishNotification和MPMoviePlayerPlaybackStateDidChangeNotification通知时应调用playbackState获取一下当前播放器状态
 
 #### 示例代码 
