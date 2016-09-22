@@ -56,7 +56,7 @@ KSY MediaPlayer iOS SDK可运行于 iPhone/iPod Touch/iPad，支持 iOS 7.0 及�
 执行pod install或者pod update后，将SDK加入工程。  
 
 ## 5. 快速集成
-[快速集成](快速集成)中提供了集成金山云播放SDK的基本方法。
+[快速集成](rapidIntegration)中提供了集成金山云播放SDK的基本方法。
 具体可以参考demo工程中的相应文件。
 
 ## 6. 注意事项
