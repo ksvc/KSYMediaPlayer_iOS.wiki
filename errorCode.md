@@ -26,7 +26,7 @@
 |KSYMPErrorCodeAudioDecodeFailed|-10015|音频解码失败|
 |KSYMPErrorCode3xxOverFlow|-10016|多次3xx跳转|
 
-也可以通过参考API文档中[KSYMPErrorCode](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Constants/KSYMPErrorCode.html)定义
+也可以通过参考API文档中[KSYMPErrorCode](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/KSYMPErrorCode.html)定义
 
 #### 说明 
 当接收到MPMoviePlayerPlaybackDidFinishNotification通知时，可通过userInfo字典中关键字MPMoviePlayerPlaybackDidFinishReasonUserInfoKey查询具体的结束原因。当结束原因为MPMovieFinishReasonPlaybackError时，userInfo字典中的关键字error指明了具体的错误码。
