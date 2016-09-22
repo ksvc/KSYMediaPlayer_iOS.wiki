@@ -1,13 +1,13 @@
 #### 1. 如何获取播放内容的总时长，当前播放时间和当前可播放长度?
-* 获取播放内容总时长，请使用[duration](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/duration)；  
-* 获取当前播放时间，请使用[currentPlaybackTime](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Protocols/KSYMediaPlayback.html#//api/name/currentPlaybackTime)，标记的是播放器已经播放的时长；  
-* 获取当前可播放长度，请使用[playableDuration](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/playableDuration)，标记的是播放器缓冲的时间，会稍大于[currentPlaybackTime](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Protocols/KSYMediaPlayback.html#//api/name/currentPlaybackTime)，与[currentPlaybackTime](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Protocols/KSYMediaPlayback.html#//api/name/currentPlaybackTime)的差值则是缓冲长度
+* 获取播放内容总时长，请使用[duration](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/duration)；  
+* 获取当前播放时间，请使用[currentPlaybackTime](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html#//api/name/currentPlaybackTime)，标记的是播放器已经播放的时长；  
+* 获取当前可播放长度，请使用[playableDuration](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/playableDuration)，标记的是播放器缓冲的时间，会稍大于[currentPlaybackTime](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html#//api/name/currentPlaybackTime)，与[currentPlaybackTime](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html#//api/name/currentPlaybackTime)的差值则是缓冲长度
 
 #### 2. 如何获得播放失败的错误码?
 * 首先需要注册监听MPMoviePlayerPlaybackDidFinishNotification通知  
 * 接受到此通知时，从notify中提取MPMoviePlayerPlaybackDidFinishReasonUserInfoKey来获得具体的结束原因，若结束原因为MPMovieFinishReasonPlaybackError，则可以进一步提取error来获得具体错误码  
-* 具体的结束原因请见[MPMovieFinishReason](结束原因)
-* 具体的错误码请参考[KSYMPErrorCode](错误码)
+* 具体的结束原因请见[MPMovieFinishReason](finishReason)
+* 具体的错误码请参考[KSYMPErrorCode](errorCode)
 * 具体代码如下：
 ```
 - (void)setupObservers
@@ -41,11 +41,11 @@
 #### 3. reload功能的使用方法
 * reload的具体说明可参考高级功能中的[reload特性](reload)  
 * 调用该方法后，当播放器完成码流解析的准备工作，同样会发送
-[MPMediaPlaybackIsPreparedToPlayDidChangeNotification](消息通知)通知
+[MPMediaPlaybackIsPreparedToPlayDidChangeNotification](notification)通知
 
 #### 4. 开始/结束缓冲的通知
-* 当播放器进入/退出缓冲状态时，都会发送[MPMoviePlayerLoadStateDidChangeNotification](消息通知)通知  
-* 接收到[MPMoviePlayerLoadStateDidChangeNotification](消息通知)通知后，应通过[loadState](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/loadState)属性(只读)获取当前的[加载状态](加载状态)；  
+* 当播放器进入/退出缓冲状态时，都会发送[MPMoviePlayerLoadStateDidChangeNotification](notification)通知  
+* 接收到[MPMoviePlayerLoadStateDidChangeNotification](notification)通知后，应通过[loadState](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/loadState)属性(只读)获取当前的[加载状态](loadStatus)；  
 * 具体代码如下：
 ```
 if (MPMoviePlayerLoadStateDidChangeNotification ==  notify.name) {
@@ -72,4 +72,4 @@ if (MPMoviePlayerLoadStateDidChangeNotification ==  notify.name) {
 * 如果在开启后台运行模式后，需要切换后台暂停，需要监听相关事件并主动调用pause操作；回到前台后主动调用play操作恢复播放
 
 ### 播放偶尔没有声音
-请确认正确处理了MPMoviePlayerSuggestReloadNotification
+请确认正确处理了[MPMoviePlayerSuggestReloadNotification](notification)通知 
