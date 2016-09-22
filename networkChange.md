@@ -22,4 +22,4 @@
 直播场景下可直接使用[reload](reload)方法进行重连
 
 #### 点播
-在点播场景下，重连后应从切换网络前停止播放的时间点开始播放，此时建议通过[一个播放实例](oneInstance)使用[点播续播](continuedBroadcastingOnDemand)功能来完成重连
+在点播场景下，重连后应从切换网络前停止播放的时间点开始播放，此时建议通过[一个播放实例](oneInstance)使用[点播续播](continuedPlayOnDemand)功能来完成重连
