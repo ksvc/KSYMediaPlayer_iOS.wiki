@@ -28,7 +28,7 @@
 	
 	* 设置url;
 	
-	* 调用[prepareToPlay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html)开始播放。由于已经设置[shouldAutoplay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/shouldAutoplay)为TRUE，则prepare完成后立即开始播放。 
+	* 调用[prepareToPlay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html#//api/name/prepareToPlay)开始播放。由于已经设置[shouldAutoplay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/shouldAutoplay)为TRUE，则prepare完成后立即开始播放。 
  	```
    KSYMoviePlayerController *_player;
    UIView *videoView;
