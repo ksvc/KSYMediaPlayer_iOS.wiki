@@ -20,7 +20,7 @@ typedef NS_ENUM(NSInteger, MPMovieScalingMode) {
 * MPMovieScalingModeFill — 满屏填充，与原始视频比例不一致
 
 #### 说明
-通过[scalingMode](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/scalingMode)属性来设置／获取当前所放模式，播放前或者播放中设置均生效。
+通过[scalingMode](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/scalingMode)属性来设置／获取当前所放模式，播放前或者播放中设置均生效。
 
 #### 示例代码 
 ```
