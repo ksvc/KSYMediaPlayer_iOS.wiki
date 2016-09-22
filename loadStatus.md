@@ -20,8 +20,8 @@ typedef NS_OPTIONS(NSUInteger, MPMovieLoadState) {
 * MPMovieLoadStateStalled - 加载中 
 
 #### 说明
-* 通过[loadState](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/loadState)属性(只读)获取当前加载状态
-* 当接收到MPMoviePlayerLoadStateDidChangeNotification通知时应调用[loadState](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/loadState)获取一下当前播放器的加载状态；
+* 通过[loadState](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/loadState)属性(只读)获取当前加载状态
+* 当接收到MPMoviePlayerLoadStateDidChangeNotification通知时应调用[loadState](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/loadState)获取一下当前播放器的加载状态；
 
 #### 示例代码 
 ```
