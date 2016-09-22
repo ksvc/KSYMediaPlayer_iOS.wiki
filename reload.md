@@ -33,7 +33,7 @@ typedef NS_ENUM(NSUInteger, MPMovieReloadMode ) {
 * MPMovieReloadMode_Accurate：精准模式，起播速度会比快速模式有所降低，但可以保证检测到所有音视频流，APP在监听到MPMoviePlayerSuggestReloadNotification通知时调用reload接口，需要将mode设置为精准模式
 
 #### 注意事项
-该方法通常用于直播场景，点播播放建议使用[点播续播](点播续播)来完成重新加载的功能，直接使用该方法会从头开始播放
+该方法通常用于直播场景，点播播放建议使用[点播续播](continuedPlayOnDemand)来完成重新加载的功能，直接使用该方法会从头开始播放
  
 #### 示例代码
 ```
