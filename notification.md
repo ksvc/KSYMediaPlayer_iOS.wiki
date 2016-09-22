@@ -11,8 +11,8 @@
 #### MPMoviePlayerPlaybackDidFinishNotification
   
 * 正常播放结束或者因为错误播放失败时发送此通知
-* userInfo字典中，关键字MPMoviePlayerPlaybackDidFinishReasonUserInfoKey指明了具体的结束原因，详细可参考[MPMovieFinishReason](结束原因)
-* 当结束原因为MPMovieFinishReasonPlaybackError时，userInfo字典中的关键字error指明了具体的错误码，详细可参考[错误码](错误码)
+* userInfo字典中，关键字MPMoviePlayerPlaybackDidFinishReasonUserInfoKey指明了具体的结束原因，详细可参考[MPMovieFinishReason](endingReason)
+* 当结束原因为MPMovieFinishReasonPlaybackError时，userInfo字典中的关键字error指明了具体的错误码，详细可参考[错误码](errorCode)
 
 #### MPMoviePlayerLoadStateDidChangeNotification
   
@@ -33,12 +33,12 @@
 #### MPMoviePlayerSuggestReloadNotification
 
 * 为提升开播速度，播放器在查找文件格式时只检查少量的数据，如果音视频数据交织情况较差，会导致播放器认为当前码流中只含有视频或者音频数据；但是在播放过程中，发现实际上存在着未检测到的音频或者视频流，此时播放器会发送此通知
-* 当用户监听到此通知时，请务必调用[- (void)reload:(NSURL *)aUrl flush:(bool)flush mode:(MPMovieReloadMode)mode](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMoviePlayerController.html#//api/name/reload:flush:mode:)方法，并将mode模式设置为[MPMovieReloadMode_Accurate](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Constants/MPMovieReloadMode.html)来重新加载码流
+* 当用户监听到此通知时，请务必调用[- (void)reload:(NSURL *)aUrl flush:(bool)flush mode:(MPMovieReloadMode)mode](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/reload:flush:mode:)方法，并将mode模式设置为[MPMovieReloadMode_Accurate](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/MPMovieReloadMode.html)来重新加载码流
 
 #### MPMoviePlayerPlaybackStatusNotification
 
 * 当播放过程中发生需要上层注意的事件时发送此通知，如实际采用的视频解码方式、解码出现错误等...
-* userInfo字典中，关键字MPMoviePlayerPlaybackStatusUserInfoKey指明了发生的具体事件，相应可参考[MPMovieStatus](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Constants/MPMovieStatus.html)。
+* userInfo字典中，关键字MPMoviePlayerPlaybackStatusUserInfoKey指明了发生的具体事件，相应可参考[MPMovieStatus](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/MPMovieStatus.html)。
 
 #### 示例代码
   
