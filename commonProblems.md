@@ -41,11 +41,11 @@
 #### 3. reload功能的使用方法
 * reload的具体说明可参考高级功能中的[reload特性](reload)  
 * 调用该方法后，当播放器完成码流解析的准备工作，同样会发送
-[MPMediaPlaybackIsPreparedToPlayDidChangeNotification](notification)通知
+MPMediaPlaybackIsPreparedToPlayDidChangeNotification
 
 #### 4. 开始/结束缓冲的通知
-* 当播放器进入/退出缓冲状态时，都会发送[MPMoviePlayerLoadStateDidChangeNotification](notification)通知  
-* 接收到[MPMoviePlayerLoadStateDidChangeNotification](notification)通知后，应通过[loadState](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/loadState)属性(只读)获取当前的[加载状态](loadStatus)；  
+* 当播放器进入/退出缓冲状态时，都会发送MPMoviePlayerLoadStateDidChangeNotification通知  
+* 接收到MPMoviePlayerLoadStateDidChangeNotification通知后，应通过[loadState](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/loadState)属性(只读)获取当前的[加载状态](loadStatus)；  
 * 具体代码如下：
 ```
 if (MPMoviePlayerLoadStateDidChangeNotification ==  notify.name) {
@@ -72,4 +72,4 @@ if (MPMoviePlayerLoadStateDidChangeNotification ==  notify.name) {
 * 如果在开启后台运行模式后，需要切换后台暂停，需要监听相关事件并主动调用pause操作；回到前台后主动调用play操作恢复播放
 
 ### 播放偶尔没有声音
-请确认正确处理了[MPMoviePlayerSuggestReloadNotification](notification)通知 
+请确认正确处理了MPMoviePlayerSuggestReloadNotification
