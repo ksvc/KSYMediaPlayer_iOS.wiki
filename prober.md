@@ -4,10 +4,10 @@
 无需启动播放即可得到文件的音视频信息描述，如文件封装格式、视频编码格式、视频宽高、音频编码格式、采样率、声道数等信息
 
 #### 功能实现
-* 此功能由类[KSYMediaInfoProber](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMediaInfoProber.html)实现
-* 文件格式描述信息定义为[KSYMediaInfo](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Classes/KSYMediaInfo.html)
-* 支持的封装格式定义为[MEDIAINFO_MUX_TYPE](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Constants/MEDIAINFO_MUX_TYPE.html)
-* 支持的音视频格式定义为[MEDIAINFO_CODEC_ID](http://ksvc.github.io/KSYMediaPlayer_iOS/html/Constants/MEDIAINFO_CODEC_ID.html)
+* 此功能由类[KSYMediaInfoProber](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMediaInfoProber.html)实现
+* 文件格式描述信息定义为[KSYMediaInfo](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMediaInfo.html)
+* 支持的封装格式定义为[MEDIAINFO_MUX_TYPE](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/MEDIAINFO_MUX_TYPE.html)
+* 支持的音视频格式定义为[MEDIAINFO_CODEC_ID](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/MEDIAINFO_CODEC_ID.html)
 * 支持一个对象进行多次文件探测
 
 #### 示例代码
