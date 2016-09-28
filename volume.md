@@ -1,5 +1,7 @@
 #### 描述
-播放时调节播放器的音量，不影响其它app和系统音量
+播放时调节播放器的音量，不影响其它app和系统音量。
+有效输入范围为0~1.0，输入参数超出范围将失效。
+输出到speaker时需同时设置左右音量为有效值，如：leftVolume ＝ rightVolume ＝ 0.5f。
       
 #### 方法
 [- (void)setVolume:(float)leftVolume rigthVolume:(float)rightVolume](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/setVolume:rigthVolume:)
