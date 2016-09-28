@@ -48,7 +48,7 @@ if(mediaInfo)
 ```
 
 #### 获取缩略图
-** 备注：v1.8.2.0版本要求缩略图的宽高参数必须大于0**
+**备注：v1.8.2.0版本要求缩略图的宽高参数必须大于0**
 ```
 NSURL *url = [NSURL URLWithString:@"http://maichang.kssws.ks-cdn.com/upload20150716161913.mp4"];
 KSYMediaInfoProber *prober = [[KSYMediaInfoProber alloc] initWithContentURL: url];
