@@ -5,8 +5,8 @@
 * 获取本地缩略图，可设定输出缩略图的宽高以及所需具体时间点的缩略图
 
 ### 版本要求
-探测音视频信息: v1.5.3 及以上
-获取缩略图: v1.8.2 及以上
+* 探测音视频信息: v1.5.3 及以上
+* 获取缩略图: v1.8.2 及以上
 
 ### 功能实现
 * 此功能由类[KSYMediaInfoProber](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMediaInfoProber.html)实现
