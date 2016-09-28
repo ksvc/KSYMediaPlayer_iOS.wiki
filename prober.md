@@ -16,6 +16,39 @@
 * 支持一个对象进行多次文件探测
 
 ### 示例代码
+
+#### 文件格式探测
+
+```
+NSURL *url = [NSURL URLWithString:@"http://maichang.kssws.ks-cdn.com/upload20150716161913.mp4"];
+KSYMediaInfoProber *prober = [[KSYMediaInfoProber alloc] initWithContentURL: url];
+KSYMediaInfo *mediaInfo = prober.ksyMediaInfo;
+if(mediaInfo)
+{
+    NSLog(@"mux type:%d", mediaInfo.type);
+    NSLog(@"bitrate:%lld", mediaInfo.bitrate);
+
+    for (KSYVideoInfo  *videoInfo in mediaInfo.videos) {
+        NSLog(@"video codec:%d", videoInfo.vcodec);
+        NSLog(@"video frame width:%d", videoInfo.frame_width);
+        NSLog(@"video frame height:%d", videoInfo.frame_height);
+    }
+        
+    for(KSYAudioInfo  *audioInfo in mediaInfo.audios)
+    {
+        NSLog(@"audio codec:%d", audioInfo.acodec);
+        NSLog(@"audio language:%@", audioInfo.language);
+        NSLog(@"audio bitrate:%lld", audioInfo.bitrate);
+        NSLog(@"audio channels:%d", audioInfo.channels);
+        NSLog(@"audio frame_size:%d", audioInfo.framesize);
+        NSLog(@"audio sample_format:%d", audioInfo.sample_format);
+        NSLog(@"audio samplerate:%d", audioInfo.samplerate);
+    }
+}
+```
+
+#### 获取缩略图
+** 备注：v1.8.2.0版本要求缩略图的宽高参数必须大于0**
 ```
 NSURL *url = [NSURL URLWithString:@"http://maichang.kssws.ks-cdn.com/upload20150716161913.mp4"];
 KSYMediaInfoProber *prober = [[KSYMediaInfoProber alloc] initWithContentURL: url];
