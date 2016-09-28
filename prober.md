@@ -1,16 +1,17 @@
-### 文件格式探测
+## 探测视频信息与获取视频缩略图功能
 
-#### 描述
-无需启动播放即可得到文件的音视频信息描述，如文件封装格式、视频编码格式、视频宽高、音频编码格式、采样率、声道数等信息
+### 描述
+* 无需启动播放即可得到文件的音视频信息描述，如文件封装格式、视频编码格式、视频宽高、音频编码格式、采样率、声道数等信息
+* 获取本地缩略图，可设定输出缩略图的宽高以及所需具体时间点的缩略图
 
-#### 功能实现
+### 功能实现
 * 此功能由类[KSYMediaInfoProber](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMediaInfoProber.html)实现
 * 文件格式描述信息定义为[KSYMediaInfo](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMediaInfo.html)
 * 支持的封装格式定义为[MEDIAINFO_MUX_TYPE](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/MEDIAINFO_MUX_TYPE.html)
 * 支持的音视频格式定义为[MEDIAINFO_CODEC_ID](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/MEDIAINFO_CODEC_ID.html)
 * 支持一个对象进行多次文件探测
 
-#### 示例代码
+### 示例代码
 ```
 NSURL *url = [NSURL URLWithString:@"http://maichang.kssws.ks-cdn.com/upload20150716161913.mp4"];
 KSYMediaInfoProber *prober = [[KSYMediaInfoProber alloc] initWithContentURL: url];
