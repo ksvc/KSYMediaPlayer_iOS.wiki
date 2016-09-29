@@ -9,17 +9,16 @@
 * 获取缩略图: v1.8.2 及以上
 
 ### 功能实现
-* 此功能由类[KSYMediaInfoProber](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMediaInfoProber.html)实现
-* 文件格式描述信息定义为[KSYMediaInfo](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMediaInfo.html)
-* 支持的封装格式定义为[MEDIAINFO_MUX_TYPE](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/MEDIAINFO_MUX_TYPE.html)
-* 支持的音视频格式定义为[MEDIAINFO_CODEC_ID](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/MEDIAINFO_CODEC_ID.html)
-* 支持一个对象进行多次文件探测
-
-### 示例代码
+相关功能均有由类[KSYMediaInfoProber](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMediaInfoProber.html)实现
 
 #### 文件格式探测
 
 [@property (nonatomic, strong) KSYMediaInfo *ksyMediaInfo](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMediaInfoProber.html#//api/name/ksyMediaInfo)
+
+* 文件格式描述信息定义为[KSYMediaInfo](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMediaInfo.html)
+* 支持的封装格式定义为[MEDIAINFO_MUX_TYPE](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/MEDIAINFO_MUX_TYPE.html)
+* 支持的音视频格式定义为[MEDIAINFO_CODEC_ID](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/MEDIAINFO_CODEC_ID.html)
+* 支持一个对象进行多次文件探测
 
 ```
 NSURL *url = [NSURL URLWithString:@"http://maichang.kssws.ks-cdn.com/upload20150716161913.mp4"];
