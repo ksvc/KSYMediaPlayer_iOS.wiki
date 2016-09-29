@@ -49,7 +49,13 @@ if(mediaInfo)
 ```
 
 #### 获取缩略图
-**备注：v1.8.2.0版本要求缩略图的宽高参数必须大于0**
+
+[- (UIImage *)getVideoThumbnailImageAtTime:(NSTimeInterval)seekTime width:(int)width height:(int)height](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMediaInfoProber.html#//api/name/getVideoThumbnailImageAtTime:width:height:)
+
+* seekTime - 单位为s，该值为0，则以视频首帧为缩略图；若大于0，则会取离该时间点最近的一个关键帧为缩略图；该值大于视频时长时，以视频首帧为缩略图
+* width - 输出缩略图的宽度，注：v1.8.2.0版本要求缩略图的宽高参数必须大于0
+* height - 输出缩略图的高度，注：v1.8.2.0版本要求缩略图的宽高参数必须大于0
+
 ```
 NSURL *url = [NSURL URLWithString:@"http://maichang.kssws.ks-cdn.com/upload20150716161913.mp4"];
 KSYMediaInfoProber *prober = [[KSYMediaInfoProber alloc] initWithContentURL: url];
