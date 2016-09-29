@@ -19,6 +19,8 @@
 
 #### 文件格式探测
 
+[@property (nonatomic, strong) KSYMediaInfo *ksyMediaInfo](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMediaInfoProber.html#//api/name/ksyMediaInfo)
+
 ```
 NSURL *url = [NSURL URLWithString:@"http://maichang.kssws.ks-cdn.com/upload20150716161913.mp4"];
 KSYMediaInfoProber *prober = [[KSYMediaInfoProber alloc] initWithContentURL: url];
