@@ -1,4 +1,4 @@
-# [[Home|Home]]
+# [[金山播放SDK主页|Home]]
 
 ## [[快速集成|rapidIntegration]]
 
