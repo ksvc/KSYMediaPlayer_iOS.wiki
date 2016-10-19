@@ -21,6 +21,7 @@
 * [[reload|reload]]
 * [[点播续播|continuedPlayOnDemand]]
 * [[画面旋转|rotate]]
+* [[画面镜像|mirror]]
 * [[静音与画面隐藏|muteAndHidePicture]]
 * [[后台音频播放|background]]
 * [[调节音量|volume]]
