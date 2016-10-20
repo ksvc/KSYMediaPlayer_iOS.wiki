@@ -6,4 +6,4 @@
  * 如果在开启后台运行模式后，需要实现切换到后台暂停音频，需要监听相关事件并主动调用pause操作。
 
 capabilities settings example:
-![background audio play](http://120.132.75.127/download/images/background.png)
+![background audio play](background.png)
