@@ -8,7 +8,7 @@
 * libbz2.tbd 或者 libbz2.dylib
 * libz.tbd 或者 libz.dylib
 
-![framework集成](http://ksy.vcloud.sdk.ks3-cn-beijing.ksyun.com/picture/ios_player_framework.png)
+![framework集成](images/ios_player_framework.png)
 
 ### Step2 调用
 打开需要集成播放视频功能的视图源码，把如下代码复制并粘贴到你将播放视频的位置，例如到播放/停止按钮的方法中。  
