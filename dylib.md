@@ -18,9 +18,17 @@
 
 ### 使用说明
 
-1. 动态的framework位于framework/live_dy文件夹中，运行demo时，需要修改Build Settings->Framework Search Paths为正确的路径
-2. Build Phases->Embed Frameworks选项中需要添加相应的framework，否则程序无法正常运行哦
+1. 动态的framework位于framework/live_dy文件夹中，编译前需要修改Build Settings->Framework Search Paths为正确的路径
+2. 运行前Build Phases->Embed Frameworks选项中需要添加相应的framework，
 
+![dynamic.png](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/images/dynamic.png)
+
+  如果未进行以上配置，运行时将会出现如下错误
+```
+dyld: Library not loaded: @rpath/...
+  Referenced from: ...
+  Reason: image not found
+```
 ### 注意事项
 为了能够顺利提交app至app store, 需要移除动态库中的x86_64和i386平台，具体操作如下:
 
@@ -42,4 +50,3 @@
 ./release-libKSYLive.sh KSYMediaPlayer lite[或vod] dy
 ```
 运行完成后，即可在../framework/dynamic文件夹中看到KSYMediaPlayer.framework，其中包含了arm64、armv7、armi386、armx86_64四个平台。
-
