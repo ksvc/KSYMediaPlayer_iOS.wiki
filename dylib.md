@@ -21,7 +21,7 @@
 1. 动态的framework位于framework/live_dy文件夹中，编译前需要修改Build Settings->Framework Search Paths为正确的路径
 2. 运行前Build Phases->Embed Frameworks选项中需要添加相应的framework，
 
-![playerdy.png](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/images/playerdy.png)
+![playerdy.png](images/playerdy.png)
 
   如果未进行以上配置，运行时将会出现如下错误
 ```
@@ -32,11 +32,11 @@ dyld: Library not loaded: @rpath/...
 ### 注意事项
 为了能够顺利提交app至app store, 需要移除动态库中的x86_64和i386平台，具体操作如下:
 
-进入KSYMediaPlayerDy.framework目录，执行命令：
-* lipo KSYMediaPlayerDy -remove x86_64  -output KSYMediaPlayerDy
-* lipo KSYMediaPlayerDy -remove i386  -output KSYMediaPlayerDy
+进入KSYMediaPlayer.framework目录，执行命令：
+* lipo KSYMediaPlayer -remove x86_64  -output KSYMediaPlayer
+* lipo KSYMediaPlayer -remove i386  -output KSYMediaPlayer
 
-执行完成后可使用lipo -info KSYMediaPlayerDy命令确认当前的动态库已经移除上面两个平台
+执行完成后可使用lipo -info KSYMediaPlayer命令确认当前的动态库已经移除上面两个平台
 
 如果不执行上述操作，那么在提交app store的时候，可能会出现ITMS-90087, ITMS-90209, ITMS-90125错误。
 
