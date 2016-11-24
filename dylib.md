@@ -21,7 +21,7 @@
 1. 动态的framework位于framework/live_dy文件夹中，编译前需要修改Build Settings->Framework Search Paths为正确的路径
 2. 运行前Build Phases->Embed Frameworks选项中需要添加相应的framework，
 
-![dynamic.png](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/images/dynamic.png)
+![playerdy.png](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/images/playerdy.png)
 
   如果未进行以上配置，运行时将会出现如下错误
 ```
