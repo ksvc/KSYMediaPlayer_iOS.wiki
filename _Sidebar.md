@@ -19,6 +19,7 @@
 
 ## 高级功能
 * [[reload|reload]]
+* [[seek|seek]]
 * [[点播续播|continuedPlayOnDemand]]
 * [[画面旋转|rotate]]
 * [[画面镜像|mirror]]
