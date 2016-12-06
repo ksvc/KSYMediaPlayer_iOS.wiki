@@ -12,6 +12,7 @@
 * [[错误码|errorCode]]
 * [[消息通知|notification]]
 * [[使用一个实例进行多次播放|oneInstance]]
+* [[直播时延控制|liveDelay]]
 * 细节说明
    * [[声音相关|audioSession]]
    * [[超时说明|timeout]]
