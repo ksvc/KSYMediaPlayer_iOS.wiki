@@ -12,7 +12,7 @@ KSYMediaPlayer iOS SDK是金山云播放内核官方推出的iOS平台上使用�
 * 与系统播放器MPMoviePlayerController接口一致，可以无缝快速切换至KSYMediaPlayer；
 * 本地全媒体格式支持, 并对主流的媒体格式(mp4, avi, wmv, flv, mkv, mov, rmvb 等 )进行优化；
 * 支持广泛的流式视频格式, HLS, RTMP, HTTP Rseudo-Streaming 等；
-* 低延时直播体验，配合金山云推流sdk，可以达到全程直播稳定的4秒内延时；
+* 低延时直播体验，配合金山云推流sdk，可以达到全程直播稳定的[3秒内延时](liveDelay)；
 * 实现快速满屏播放，为用户带来更快捷优质的播放体验；
 * 支持画面旋转，音量调节等各种功能；
 * 版本适配支持iOS 7.0以上版本；
