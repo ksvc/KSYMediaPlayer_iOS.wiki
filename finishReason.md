@@ -19,7 +19,7 @@ typedef NS_ENUM(NSInteger, MPMovieFinishReason) {
 
 #### 说明  
 * 当接收到MPMoviePlayerPlaybackDidFinishNotification通知时，可通过userInfo字典中关键字MPMoviePlayerPlaybackDidFinishReasonUserInfoKey查询具体的结束原因
-* 当结束原因为MPMovieFinishReasonPlaybackError时，userInfo字典中的关键字error指明了具体的错误码。
+* 当结束原因为MPMovieFinishReasonPlaybackError时，userInfo字典中的关键字error指明了具体的[错误码](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/errorCode)。
 
 #### 示例代码 
 ```
