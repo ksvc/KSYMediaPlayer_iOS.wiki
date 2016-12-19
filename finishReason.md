@@ -18,7 +18,8 @@ typedef NS_ENUM(NSInteger, MPMovieFinishReason) {
 * MPMovieFinishReasonUserExited - 用户主动退出  
 
 #### 说明  
-当接收到MPMoviePlayerPlaybackDidFinishNotification通知时，可通过userInfo字典中关键字MPMoviePlayerPlaybackDidFinishReasonUserInfoKey查询具体的结束原因
+* 当接收到MPMoviePlayerPlaybackDidFinishNotification通知时，可通过userInfo字典中关键字MPMoviePlayerPlaybackDidFinishReasonUserInfoKey查询具体的结束原因
+* 当结束原因为MPMovieFinishReasonPlaybackError时，userInfo字典中的关键字error指明了具体的错误码。
 
 #### 示例代码 
 ```
