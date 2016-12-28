@@ -1,5 +1,5 @@
 ## 快速集成
-
+**如果项目中已经集成[推流SDK](https://github.com/ksvc/KSYLive_iOS)，因为其中已经包含本SDK，则不需要再单独集成播放SDK，否则会有冲突**  
 ### Step1 集成framework
 将金山云SDK解压后，将framework目录下KSYMediaPlayer.framework复制到项目下，选择需要集成的target，在target->Build Phases->Link Binary With Libraries下，将KSYMediaPlayer.framework添加进去，然后添加另外四个系统库：
 
@@ -17,6 +17,11 @@
  
     ```
 #import <KSYMediaPlayer/KSYMediaPlayer.h>
+    ```
+如果已经集成推流SDK，则需要导入的头文件为如下头文件，其中已经包含了播放器的头文件
+
+    ```
+#import <libksygpulive/libksygpulive.h>
     ```
 2. 初始化player   
 </br>
