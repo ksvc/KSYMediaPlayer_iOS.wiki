@@ -93,18 +93,16 @@ KSYLive_iOS的Demo中提供了KSYUIRecorderKit类实现录屏功能，KSYRecordV
 #### 录制完成后对于文件的操作  
 
 因为stopRecord操作为异步操作，所以stopRecord调用结束后并不表示文件已经写完，需要用以下方式处理  
+
 1. 启动录制前注册KSYStreamStateDidChangeNotification消息  
-
 	```
-	    [[NSNotificationCenter defaultCenter]addObserver:self
-                                            selector:@selector(onStreamStateChange:)
-                                                name:(KSYStreamStateDidChangeNotification)
-                                              object:nil];
-
-	```
+    [[NSNotificationCenter defaultCenter]addObserver:self
+                                    selector:@selector(onStreamStateChange:)
+                                        name:(KSYStreamStateDidChangeNotification)
+                                      object:nil];
+    ```
 
 2. 当收到KSYStreamStateDidChangeNotification消息，且_kit.writer.streamState的值为KSYStreamStateIdle时才表示文件已经写完，此时可以进一步处理文件，否则有可能因为文件被占用导致操作失败  
-
 	```
 	- (void) onStreamStateChange :(NSNotification *)notification{	    
 	    if (_kit.writer.streamState == KSYStreamStateIdle && _kit.bPlayRecord == NO){
