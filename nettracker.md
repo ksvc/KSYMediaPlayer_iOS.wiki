@@ -48,22 +48,69 @@
     tracker =  [[KSYNetTracker alloc] init];
 ```
 
-#### 2. 配置属性
+#### 2. 监听消息
+
+```
+    [[NSNotificationCenter defaultCenter]addObserver:self
+                                            selector:@selector(handleTrackerNotify:)
+                                                name:(KSYNetTrackerOnceDoneNotification)
+                                              object:tracker];
+    
+    [[NSNotificationCenter defaultCenter]addObserver:self
+                                            selector:@selector(handleTrackerNotify:)
+                                                name:(KSYNetTrackerFinishedNotification)
+                                              object:tracker];
+    
+    [[NSNotificationCenter defaultCenter]addObserver:self
+                                            selector:@selector(handleTrackerNotify:)
+                                                name:(KSYNetTrackerErrorNotification)
+                                              object:tracker];
+```
+#### 3. 配置属性
 
 ```
     tracker.action = KSY_NETTRACKER_ACTION_MTR;
 ```
 
-#### 3. 开始探测
+#### 4. 开始探测
 
 ```
     [tracker start:@"www.baidu.com"];
 ```
 
-#### 4. 获取探测结果
+#### 5. 获取探测结果
 
 ```
-    tracker.routerInfo[0];
+    for(KSYNetRouterInfo  *netInfo in tracker.routerInfo)
+    {
+        if(netInfo.ips)
+        {
+            j = 0;
+            for(NSString *ip in netInfo.ips)
+            {
+                if(j == 0)
+                {
+                    infoLog = [infoLog stringByAppendingFormat:@"%-3d", i];
+                    infoLog = [infoLog stringByAppendingFormat:@"%-16s", [ip UTF8String]];
+                    infoLog = [infoLog stringByAppendingFormat:@"%-4d", netInfo.number];
+                    infoLog = [infoLog stringByAppendingFormat:@"%5.1fms", netInfo.tmax];
+                    infoLog = [infoLog stringByAppendingFormat:@"%5.1fms", netInfo.tmin];
+                    infoLog = [infoLog stringByAppendingFormat:@"%5.1fms", netInfo.tavg];
+                    infoLog = [infoLog stringByAppendingFormat:@"  %-6.1f", netInfo.tdev];
+                    infoLog = [infoLog stringByAppendingFormat:@"%-4.1f\n", netInfo.loss];
+                }
+                else
+                    infoLog = [infoLog stringByAppendingFormat:@"    %-16s\n", [ip UTF8String]];
+                j++;
+            }
+        }
+        i++;
+    }
 ```
 
+#### 6. 结束探测
+
+```
+    [tracker stop];
+```
 ### 六、补充说明
