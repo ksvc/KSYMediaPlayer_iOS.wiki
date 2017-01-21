@@ -19,7 +19,7 @@
 
 | 属性/方法 | 默认值 | 说明 | 有效范围 |
 |:-------:|:-----:|:----:|:----:| 
-|action|KSY_NETTRACKER_ACTION_MTR|探测方式: Ping 或者 MTR|KSY_NETTRACKER_ACTION_MTR - KSY_NETTRACKER_ACTION_PING |
+|action|KSY_NETTRACKER_ ACTION_MTR|探测方式: Ping 或者 MTR|KSY_NETTRACKER_ ACTION_MTR - KSY_NETTRACKER_ ACTION_PING |
 |timeout|1000|探测报文的超时时间，单位是ms|100 - 2000 |
 |maxttl|64|探测使用的最大ttl值|1 - 0x7FFFFFFF |
 |number|10|探测次数| 1 - 20 |
