@@ -19,7 +19,7 @@
 
 | 属性/方法 | 默认值 | 说明 | 有效范围 |
 |:-------:|:-----:|:----:|:----:| 
-|action|KSY_NETTRACKER_ ACTION_MTR|探测方式: Ping 或者 MTR|KSY_NETTRACKER_ ACTION_MTR - KSY_NETTRACKER_ ACTION_PING |
+|action|KSY_NETTRACKER_ ACTION_MTR|探测方式: Ping 或者 MTR|KSY_NETTRACKER_ACTION_MTR - KSY_NETTRACKER_ACTION_PING |
 |timeout|1000|探测报文的超时时间，单位是ms|100 - 2000 |
 |maxttl|64|探测使用的最大ttl值|1 - 0x7FFFFFFF |
 |number|10|探测次数| 1 - 20 |
@@ -28,12 +28,17 @@
 
 #### 1. KSYNetTrackerOnceDoneNotification
   * 完成一次探测时发送一次通知
+  * 监听到此消息后可通过routerInfo获取已完成的统计结果
+  * 如果当前的探测方式为KSY_NETTRACKER_ACTION_PING，则在usrInfo字典中，关键字count指明当前的探测次数；关键字rtt表示本次探测消耗的时间，单位是ms
 
 #### 2. KSYNetTrackerFinishedNotification
-  * 完成一次探测时发送一次通知
+  * 完成所有探测通知时发送此消息
+  * 监听到此消息后可通过routerInfo获取全部统计结果
+  * 获取到探测结果后需要调用stop方法结束本次探测
 
 #### 3. KSYNetTrackerErrorNotification
-  * 完成一次探测时发送一次通知
+  * 探测过程中出现错误时发送此消息
+  * 监听到此消息后，应调用stop方法结束探测
 
 ### 五、调用示例
 
