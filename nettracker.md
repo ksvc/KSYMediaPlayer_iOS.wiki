@@ -13,19 +13,19 @@
 
 ### 二、功能实现
 * v1.9.5及以上版本支持该功能
-* 相关功能均有由类KSYNetTracker实现
-* KSYNetTracker支持一个对象完成多次探测，不需要每次探测前都重新创建对象
-* 完成本次探测时需要调用stop方法，方可调用start启动下一次探测
-* 探测过程中修改配置项不会立即生效，下次调用start启动探测时生效，建议所有配置项的修改在启动探测前进行
+* 相关功能均有由类[KSYNetTracker](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYNetTracker.html)实现
+* [KSYNetTracker](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYNetTracker.html)支持一个对象完成多次探测，不需要每次探测前都重新创建对象
+* 完成本次探测时需要调用[stop](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYNetTracker.html#//api/name/stop)方法，方可调用[start](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYNetTracker.html#//api/name/start:)启动下一次探测
+* 探测过程中修改配置项不会立即生效，下次调用[start](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYNetTracker.html#//api/name/start:)启动探测时生效，建议所有配置项的修改在启动探测前进行
 
 ### 三、配置项
 
 | 属性/方法 | 默认值 | 说明 | 有效范围 |
 |:-------:|:-----:|:----:|:----:| 
-|action|KSY_NETTRACKER_ ACTION_MTR|探测方式: Ping 或者 MTR|KSY_NETTRACKER_ACTION_MTR - KSY_NETTRACKER_ACTION_PING |
-|timeout|1000|探测报文的超时时间，单位是ms|100 - 2000 |
-|maxttl|64|探测使用的最大ttl值|1 - 0x7FFFFFFF |
-|number|10|探测次数| 1 - 20 |
+|[action](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYNetTracker.html#//api/name/action)|[KSY_NETTRACKER_ ACTION_MTR](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/KSY_NETTRACKER_ACTION.html)|探测方式: Ping 或者 MTR|KSY_NETTRACKER_ACTION_MTR - KSY_NETTRACKER_ACTION_PING |
+|[timeout](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYNetTracker.html#//api/name/timeout)|1000|探测报文的超时时间，单位是ms|100 - 2000 |
+|[maxttl](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYNetTracker.html#//api/name/maxttl)|64|探测使用的最大ttl值|1 - 0x7FFFFFFF |
+|[number](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYNetTracker.html#//api/name/number)|10|探测次数| 1 - 20 |
 
 ### 四、消息通知
 
@@ -81,7 +81,7 @@
     [tracker start:@"www.baidu.com"];
 ```
 
-#### 5. 获取探测结果
+#### 5. 获取探测结果[routerInfo](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYNetTracker.html#//api/name/routerInfo)
 
 ```
     for(KSYNetRouterInfo  *netInfo in tracker.routerInfo)
@@ -143,4 +143,3 @@ index	   ip		 number  max	 min  	avg 	stdev	 lost
     - 第9跳的设备不支持响应ttl过小的ICMP报文
 
   * 如果探测报文的转发路径出现变化，则探测结果中可能会出现一跳上有多个ip地址的情况
-
