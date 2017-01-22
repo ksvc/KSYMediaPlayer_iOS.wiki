@@ -33,6 +33,7 @@
 * [[文件格式探测与获取缩略图|prober]]
 * [[动态库|dylib]]
 * [[网络探测|nettracker]]
+* [[短视频录制|playerRecord]]
 
 ## [[DEBUG信息说明|debugInfo]]
 ## [[常见问题|commonProblems]]
