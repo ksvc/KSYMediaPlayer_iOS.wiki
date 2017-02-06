@@ -1,10 +1,14 @@
 ## 直播时延控制
-### 说明
-播放器针对直播场景时，提供了时延控制接口。  
-合理的播放器缓冲延时，可以降低播放卡顿率。
 
 ### 使用
 ```
 KSYMoviePlayerController.bufferTimeMax
 ```
 具体请见[bufferTimeMax](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/bufferTimeMax)
+
+### 说明
+bufferTimeMax设置为播放直播流时的最大缓冲时长；    
+该设置是在直播延时和卡顿之间的一个折中方案；  
+如果不进行缓冲或者缓冲特别小，当网络发生抖动时，直播会频繁的出现卡顿；  
+如果缓冲过大或者将所有数据全部缓冲，当直播服务器端缓冲的数据过多时在开播后不会进行追赶，导致直播延迟变高；  
+设置bufferTimeMax后，当缓冲时长小于设置的值时，不会进行任何操作，正常播放。当缓冲的时长超过设置的值时，将会丢弃旧的数据进行追赶，使直播的延时控制在bufferTimeMax的值之内；  
