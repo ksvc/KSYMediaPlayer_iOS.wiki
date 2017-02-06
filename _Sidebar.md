@@ -32,6 +32,7 @@
 * [[切换视频|oneInstance]]
 * [[seek|seek]]
 * [[点播续播|continuedPlayOnDemand]]
+* [[视频反交错处理|deinterlace]]
 
 
 ## 高级功能
