@@ -28,6 +28,7 @@
 * [[reload|reload]]
 
 ## 点播相关
+* [[使用点播库|vodframework]]
 * [[循环播放|loop]]
 * [[切换视频|oneInstance]]
 * [[seek|seek]]
