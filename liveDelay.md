@@ -1,12 +1,17 @@
 ## 直播时延控制
 
-### 定义
+### 1. 定义
 ```
 @property NSTimeInterval bufferTimeMax
 ```
 具体参见[bufferTimeMax](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/bufferTimeMax)
 
-### 说明
+### 2. 示例代码
+```
+_player.bufferTimeMax = 5;
+```
+
+### 3. 说明
 * bufferTimeMax设置为播放直播流时的最大缓冲时长
 
 * 该设置是在直播延时和卡顿之间的一个折中方案
