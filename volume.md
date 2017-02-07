@@ -1,5 +1,7 @@
 ## 音量控制
 
+音量调节不涉及系统音量，更改的是播放器解码后的音频数据数值。
+
 ### 1. 定义
 [- (void)setVolume:(float)leftVolume rigthVolume:(float)rightVolume](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/setVolume:rigthVolume:)
 
