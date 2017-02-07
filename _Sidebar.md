@@ -10,7 +10,7 @@
 * [[画面镜像|mirror]]
 * [[静音与画面隐藏|muteAndHidePicture]]
 * [[后台音频播放|background]]
-* [[调节音量|volume]]
+* [[音量调节|volume]]
 * [[截图|shotScreen]]
 * [[播放状态|playStatus]]
 * [[加载状态|loadState]]
