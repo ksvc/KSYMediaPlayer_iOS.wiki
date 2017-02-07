@@ -13,6 +13,7 @@
 ####2.2 使用KSYLive_iOS  
 
 * 使用framework的方式参见KSYLive_iOS的[readme](https://github.com/ksvc/KSYLive_iOS)中3.3.2的说明
+
 * 使用pod的方式参见参见KSYLive_iOS的[readme](https://github.com/ksvc/KSYLive_iOS)中3.2.3的说明  
 
 
