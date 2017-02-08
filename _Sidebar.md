@@ -4,7 +4,7 @@
 
 ## 播放说明
 * [[播放器配置|playerConfiguration]]
-* [[缩放模式|contentMode]]
+* [[画面填充模式|contentMode]]
 * [[解码方式|decoderMode]]
 * [[画面旋转|rotate]]
 * [[画面镜像|mirror]]
