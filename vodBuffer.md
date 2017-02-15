@@ -28,3 +28,5 @@ _player.bufferSizeMax = 20;
 
 * bufferTimeMax和bufferSizeMax同时设置时，将以小值为准，即满足其中任意一个条件时就不再缓冲
 
+* bufferTimeMax在点播时默认值为1小时，bufferSizeMax默认为15M，因为实际缓冲是以小值为准，所以要单独将某一项设为比较大的值时，可能因为另一项的默认值比较小导致无效（这里主要是bufferSizeMax的默认值较小，如果单独修改time的值可能无效）
+
