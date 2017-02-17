@@ -34,6 +34,7 @@
 * [[seek|seek]]
 * [[点播续播|continuedPlayOnDemand]]
 * [[视频反交错处理|deinterlace]]
+* [[缓冲设置|vodBuffer]]
 
 
 ## 高级功能
