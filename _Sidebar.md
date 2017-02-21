@@ -46,6 +46,7 @@
 
 ## [[DEBUG信息说明|debugInfo]]
 ## [[常见问题|commonProblems]]
+* [[license和版本|license]]
 * [[m3u8直播频繁卡顿|hlsStalledd]]
 
 ## [[API接口速查|https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/index.html]]
