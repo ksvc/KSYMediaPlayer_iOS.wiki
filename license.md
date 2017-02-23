@@ -1,5 +1,9 @@
 ### License
-KSYMediaPlayer's license information, please read [LICENSE](https://github.com/ksvc/KSYMediaPlayer_iOS/blob/master/LICENSE)
+KSYMediaPlayer SDK提供给开发者免费收费, 可以用于商业使用，基于[Apache License 2.0](https://github.com/ksvc/KSYMediaPlayer_iOS/blob/master/LICENSE)。
+
+The KSYMediaPlayer is an Android player SDK based on [Apache License 2.0](https://github.com/ksvc/KSYMediaPlayer_iOS/blob/master/LICENSE), which could be used in commercial products, free of charge.
+
+More detailed information aboud KSYMediaPlayer SDK is included in [LICENSE](https://github.com/ksvc/KSYMediaPlayer_iOS/blob/master/LICENSE).
 
 ### Included Project
 |Included Project| LICENSE|VERSION|
