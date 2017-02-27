@@ -44,9 +44,9 @@
 * [[网络探测|nettracker]]
 * [[短视频录制|playerRecord]]
 
-## [[DEBUG信息说明|debugInfo]]
 ## [[常见问题|commonProblems]]
 * [[license和版本|license]]
 * [[m3u8直播频繁卡顿|hlsStalledd]]
 
+## [[DEBUG信息说明|debugInfo]]
 ## [[API接口速查|https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/index.html]]
