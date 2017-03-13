@@ -40,7 +40,7 @@ dyld: Library not loaded: @rpath/...
 
 如果不执行上述操作，那么在提交app store的时候，可能会出现ITMS-90087, ITMS-90209, ITMS-90125错误。
 
-#### 5.1 模拟器版本说明
+#### 4.1 模拟器版本说明
 从v1.8.1版本开始，我们已经在动态库中为您移除了i386和x86_64两个平台  
 
 如果需要以上两个平台的动态库，请您移步[https://github.com/ksvc/KSYLive_iOS](https://github.com/ksvc/KSYLive_iOS)  
