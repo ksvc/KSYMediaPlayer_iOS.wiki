@@ -26,6 +26,7 @@
 ## 直播相关
 * [[直播时延控制|liveDelay]]
 * [[reload|reload]]
+* [[开播时间|launchTime]]
 
 ## 点播相关
 * [[使用点播库|vodframework]]
