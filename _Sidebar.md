@@ -17,6 +17,7 @@
 * [[结束原因|finishReason]]
 * [[错误码|errorCode]]
 * [[消息通知|notification]]
+* [[设置HTTP头域|setHttpHeader]]
 * 细节说明
    * [[声音相关|audioSession]]
    * [[超时说明|timeout]]
