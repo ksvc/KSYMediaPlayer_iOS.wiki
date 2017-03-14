@@ -14,5 +14,4 @@
 * 视频数据上抛的回调方法  
 [@property (nonatomic, copy) KSYPlyVideoDataBlock videoDataBlock](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/videoDataBlock)
 * 音频数据上抛的回调方法  
-[@property (nonatomic, copy) KSYPlyAudioDataBlock audioDataBlock]
-(https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/audioDataBlock)
+[@property (nonatomic, copy) KSYPlyAudioDataBlock audioDataBlock](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/audioDataBlock)
