@@ -2,7 +2,7 @@
 
 效果图如下：
 
-![悬浮窗效果](images/FloatWin.png)
+![悬浮窗效果](images/FloatWin.jpg)
 
 ### 1. 实现思路
 
