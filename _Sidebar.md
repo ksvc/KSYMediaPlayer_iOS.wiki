@@ -44,7 +44,7 @@
 * [[动态库|dylib]]
 * [[网络探测|nettracker]]
 * [[短视频录制|playerRecord]]
-* [[多页面切换|multiView]]
+* [[悬浮窗|floatWin]]
 
 ## [[常见问题|commonProblems]]
 * [[license和版本|license]]
