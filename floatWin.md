@@ -6,9 +6,15 @@
 
 ### 1. 实现思路
 
+* 
+
+* 将播放器对象中的view设置为悬浮窗的窗口大小
+
+* 将播放器对象中view通过addSubView添加到悬浮窗UIView上
+
 ### 2. 示例代码
 
-假设全屏显示的UIViewController对象为_playerVC，悬浮窗显示的UIViewController对象为_floatVC，播放器对象为player
+其中全屏显示的UIViewController对象为_playerVC，悬浮窗显示的UIViewController对象为_floatVC，播放器对象为player
 
 * 在全屏UIViewController对象_playerVC中, 创建播放器对象player以及悬浮窗_floatVC，关键是需要将_playerVC设置给_floatVC，以便_floatVC得到_player对象
 
