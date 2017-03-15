@@ -38,13 +38,13 @@
 * [[视频反交错处理|deinterlace]]
 * [[缓冲设置|vodBuffer]]
 
-
 ## 高级功能
 * [[原始音视频数据获取|rawData]]
 * [[文件格式探测与获取缩略图|prober]]
 * [[动态库|dylib]]
 * [[网络探测|nettracker]]
 * [[短视频录制|playerRecord]]
+* [[多页面切换|multiView]]
 
 ## [[常见问题|commonProblems]]
 * [[license和版本|license]]
