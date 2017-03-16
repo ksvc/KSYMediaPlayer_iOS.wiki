@@ -45,6 +45,7 @@
 * [[网络探测|nettracker]]
 * [[短视频录制|playerRecord]]
 * [[悬浮窗|floatWin]]
+* [[音频输出设置|audioOutputSetting]]
 
 ## [[常见问题|commonProblems]]
 * [[license和版本|license]]
