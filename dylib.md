@@ -56,3 +56,5 @@ dyld: Library not loaded: @rpath/...
 
 1. 使用Weakly Linked
 2. 使用objc_getClass来找到对应的Class后进行调用
+
+> 该方案只能发行越狱版本，提交APPStore后将导致iOS 7.x 版本加载crash。
