@@ -43,7 +43,7 @@
 * [[文件格式探测与获取缩略图|prober]]
 * [[动态库|dylib]]
 * [[网络探测|nettracker]]
-* [[短视频录制|playerRecord]]
+* [[短视频录制(播放录屏)|playerRecord]]
 * [[悬浮窗|floatWin]]
 * [[音频输出设置|audioOutputSetting]]
 
