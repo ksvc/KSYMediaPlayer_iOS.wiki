@@ -37,6 +37,7 @@
 * [[点播续播|continuedPlayOnDemand]]
 * [[视频反交错处理|deinterlace]]
 * [[缓冲设置|vodBuffer]]
+* [[url列表播放|fileList]]
 
 ## 高级功能
 * [[原始音视频数据获取|rawData]]
