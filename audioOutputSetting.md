@@ -6,11 +6,9 @@
 
 ### 1.定义
 
-```
-@property(nonatomic) MPMovieAudioPan audioPan;
-```
+[@property(nonatomic) MPMovieAudioPan audioPan](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/audioPan)
 
-MPMovieAudioPan定义如下：
+[MPMovieAudioPan](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/MPMovieAudioPan.html)定义如下：
 
 ```
 typedef NS_ENUM(NSInteger, MPMovieAudioPan) {
@@ -34,4 +32,3 @@ typedef NS_ENUM(NSInteger, MPMovieAudioPan) {
 ```
    _player.audioPan = MPMovieAudioPan_Stereo;
 ```
-
