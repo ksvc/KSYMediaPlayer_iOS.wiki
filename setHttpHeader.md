@@ -6,9 +6,8 @@
 
 ### 1. 定义
 
-```
--(void)setHttpHeaders:(NSDictionary *)headers;
-```
+[-(void)setHttpHeaders:(NSDictionary *)headers;](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/setHttpHeaders:)
+
 
 ### 2. 说明
 * 在[prepareToPlay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html#//api/name/prepareToPlay)方法前调用生效
