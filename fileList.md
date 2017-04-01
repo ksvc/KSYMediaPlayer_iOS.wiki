@@ -29,6 +29,7 @@
 
 ### 2. 特性说明
 
+* 可支持的分片封装格式包括flv、ts、mp4等
 * 要求所有的分片封装格式、音视频编码格式、参数完全相同，不同的话可能会造成后面的分片无法正常播放
 * 播放器会将该地址作为一个视频来播放，与时间相关的方法，如currentPlaybackTime、duration、seekTo等，都是基于整体来计算的
 * MPMediaPlaybackIsPreparedToPlayDidChangeNotification和MPMoviePlayerPlaybackDidFinishNotification消息在播放过程中只发送一次，而不是每个分片播放时都会发送
@@ -58,3 +59,7 @@
    [player setUrl:url fileList:_list];
 
 ```
+
+### 4. 注意事项
+
+1. 由于prepare时需要依次解析所有分片的格式信息，建议播放list形式的url时，使用setTimeout方法将prepare超时时间设置长一些。例如假设每个分片的的允许超时时间为T秒，如果有N个分片，prepare超时时间可设置为不超过N*T秒。
