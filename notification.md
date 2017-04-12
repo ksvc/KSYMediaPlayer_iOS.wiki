@@ -1,5 +1,8 @@
-### 播放器支持的消息通知
+## 消息通知
 
+播放过程中发生较为重要的变化时会发送通知，用户需要监听这些通知，捕获到消息时做出相应处理，以获得更好的用户体验。
+
+### 1. 支持的消息通知
 #### MPMediaPlaybackIsPreparedToPlayDidChangeNotification 
 
 * 播放器完成对视频文件的初始化时发送此通知
@@ -40,9 +43,16 @@
 * 当播放过程中发生需要上层注意的事件时发送此通知，如实际采用的视频解码方式、解码出现错误等...
 * userInfo字典中，关键字MPMoviePlayerPlaybackStatusUserInfoKey指明了发生的具体事件，相应可参考[MPMovieStatus](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/MPMovieStatus.html)。
 
-#### 示例代码
-  
-* **注册Observers**
+#### MPMoviePlayerNetworkStatusChangeNotification
+> v2.1.1及以上版本支持
+* 网络状态发生变化时会发送此通知
+* userInfo字典中，关键字MPMoviePlayerLastNetworkStatusUserInfoKey和MPMoviePlayerCurrNetworkStatusUserInfoKey分别指明了网络变化前后的状态，用户可根据产品需求做出相应处理，有关网络切换的更多内容，请参考：[https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/networkChange](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/networkChange)
+
+### 2. 示例代码
+
+以MPMediaPlaybackIsPreparedToPlayDidChangeNotification通知为例说明注册和去注册的方法，其他通知方法相同。
+
+#### 2.1注册Observers
 ```
 - (void)setupObservers
 {
@@ -50,71 +60,15 @@
                 selector:@selector(handlePlayerNotify:)
                 name:(MPMediaPlaybackIsPreparedToPlayDidChangeNotification)
                 object:nil];
-    [[NSNotificationCenter defaultCenter]addObserver:self
-                selector:@selector(handlePlayerNotify:)
-                name:(MPMoviePlayerPlaybackStateDidChangeNotification)
-                object:nil];
-    [[NSNotificationCenter defaultCenter]addObserver:self
-                selector:@selector(handlePlayerNotify:)
-                name:(MPMoviePlayerPlaybackDidFinishNotification)
-                object:nil];
-    [[NSNotificationCenter defaultCenter]addObserver:self
-                selector:@selector(handlePlayerNotify:)
-                name:(MPMoviePlayerLoadStateDidChangeNotification)
-                object:nil];
-    [[NSNotificationCenter defaultCenter]addObserver:self
-                selector:@selector(handlePlayerNotify:)
-                name:(MPMovieNaturalSizeAvailableNotification)
-                object:nil];
-    [[NSNotificationCenter defaultCenter]addObserver:self
-                selector:@selector(handlePlayerNotify:)
-                name:(MPMoviePlayerFirstVideoFrameRenderedNotification)
-                object:nil];
-    [[NSNotificationCenter defaultCenter]addObserver:self
-                selector:@selector(handlePlayerNotify:)
-                name:(MPMoviePlayerFirstAudioFrameRenderedNotification)
-                object:nil];
-    [[NSNotificationCenter defaultCenter]addObserver:self
-                selector:@selector(handlePlayerNotify:)
-                name:(MPMoviePlayerSuggestReloadNotification)
-                object:nil];
-    [[NSNotificationCenter defaultCenter]addObserver:self
-                selector:@selector(handlePlayerNotify:)
-                name:(MPMoviePlayerPlaybackStatusNotification)
-                object:nil];
 }
 ```  
 
-* **去注册Observers**  
+#### 2.2 去注册Observers
 ```
 - (void)releaseObservers 
 {
     [[NSNotificationCenter defaultCenter]removeObserver:self
                 name:MPMediaPlaybackIsPreparedToPlayDidChangeNotification
-                object:nil];
-    [[NSNotificationCenter defaultCenter]removeObserver:self
-                name:MPMoviePlayerPlaybackStateDidChangeNotification
-                object:nil];
-    [[NSNotificationCenter defaultCenter]removeObserver:self
-                name:MPMoviePlayerPlaybackDidFinishNotification
-                object:nil];
-    [[NSNotificationCenter defaultCenter]removeObserver:self
-                name:MPMoviePlayerLoadStateDidChangeNotification
-                object:nil];
-    [[NSNotificationCenter defaultCenter]removeObserver:self
-                name:MPMovieNaturalSizeAvailableNotification
-                object:nil];
-    [[NSNotificationCenter defaultCenter]removeObserver:self
-                name:MPMoviePlayerFirstVideoFrameRenderedNotification
-                object:nil];
-    [[NSNotificationCenter defaultCenter]removeObserver:self
-                name:MPMoviePlayerFirstAudioFrameRenderedNotification
-                object:nil];
-    [[NSNotificationCenter defaultCenter]removeObserver:self
-                name:MPMoviePlayerSuggestReloadNotification
-                object:nil];
-    [[NSNotificationCenter defaultCenter]removeObserver:self
-                name:MPMoviePlayerPlaybackStatusNotification
                 object:nil];
 }
 ```
