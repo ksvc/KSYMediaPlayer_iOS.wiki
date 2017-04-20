@@ -14,27 +14,29 @@
 打开需要集成播放视频功能的视图源码，把如下代码复制并粘贴到你将播放视频的位置，例如到播放/停止按钮的方法中。  
 
 1. 导入头文件 
- 
-    ```
+ ```
 #import <KSYMediaPlayer/KSYMediaPlayer.h>
-    ```
+```
+
 如果已经集成推流SDK，则需要导入的头文件为如下头文件，其中已经包含了播放器的头文件
 
-    ```
+```
 #import <libksygpulive/libksygpulive.h>
-    ```
+```
+
 2. 初始化player   
 </br>
-初始化需要几个步骤：
+初始化需要几个步骤：  
 
-	* 准备需要视频播放的UIView;
-	
-	* 新建player;
-	
-	* 设置url;
-	
-	* 调用[prepareToPlay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html#//api/name/prepareToPlay)开始播放。由于已经设置[shouldAutoplay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/shouldAutoplay)为TRUE，则prepare完成后立即开始播放。 
- 	```
+* 准备需要视频播放的UIView;  
+
+* 新建player;  	
+
+* 设置url;  
+
+* 调用[prepareToPlay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html#//api/name/prepareToPlay)开始播放。由于已经设置[shouldAutoplay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/shouldAutoplay)为TRUE，则prepare完成后立即开始播放。   
+
+ ```
    KSYMoviePlayerController *_player;
    UIView *videoView;
    _videoView = [[UIView alloc] init];
@@ -49,7 +51,7 @@
    _player.shouldAutoplay = TRUE;
    _player.scalingMode = MPMovieScalingModeAspectFit;
    [_player prepareToPlay];
-	```
+```
 **说明：本SDK中不带任何播放控件，controlStyle只能设置为MPMovieControlStyleNone。**
 	
 3. 设置监听  
