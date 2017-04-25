@@ -30,7 +30,9 @@
 也可以通过参考API文档中[KSYMPErrorCode](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/KSYMPErrorCode.html)定义
 
 ### 2. 说明 
-当接收到MPMoviePlayerPlaybackDidFinishNotification通知时，可通过userInfo字典中关键字MPMoviePlayerPlaybackDidFinishReasonUserInfoKey查询具体的结束原因。当结束原因为MPMovieFinishReasonPlaybackError时，userInfo字典中的关键字error指明了具体的错误码。
+* 当接收到MPMoviePlayerPlaybackDidFinishNotification通知时，可通过userInfo字典中关键字MPMoviePlayerPlaybackDidFinishReasonUserInfoKey查询具体的结束原因。当结束原因为MPMovieFinishReasonPlaybackError时，userInfo字典中的关键字error指明了具体的错误码。
+
+* 如果开启了网络连通性的探测，那在断网的情况下调用[prepareToPlay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html#//api/name/prepareToPlay)方法，SDK上报的错误码为[KSYMPErrorNetworkUnReachable](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/errorCode)；否则上报的错误码为[KSYMPErrorCodeDNSParseFailed](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/errorCode)
 
 ### 3. 示例代码
 ```
