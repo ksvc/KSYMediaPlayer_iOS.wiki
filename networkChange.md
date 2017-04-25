@@ -26,4 +26,26 @@
 
 ### 四、 网络连通性判断
 
-从v2.1.1版本开始，SDK中增加了networkStatus属性和MPMoviePlayerNetworkStatusChangeNotification消息，可用于判断网络的连通性。
+> v2.1.1及以上版本支持
+
+#### 4.1 相关方法
+
+* 网络连通性的探测地址，默认为www.kingsoft.com。支持用户自定义，自定义的地址需为真实有效的网络地址；如果设置为nil，则表示不需要开启网络连通性的探测
+```
+@property (nonatomic, readwrite) NSString* networkDetectURL;
+```
+
+* 网络连通状态。如果该值为不等于KSYNetworkStatus枚举中的任意值，则表明当前尚未监测到网络状态；或者是networkDetectURL设置为了nil
+```
+@property (nonatomic, readonly) KSYNetworkStatus networkStatus;
+```
+
+* [网络连通状态发送变化时发送的通知](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/notification)
+```
+MPMoviePlayerNetworkStatusChangeNotification
+```
+
+#### 4.2 注意事项
+* 如果开启了网络连通性的探测，那么在断网的情况下调用[prepareToPlay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html#//api/name/prepareToPlay)方法，SDK上报的错误码为[KSYMPErrorNetworkUnReachable](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/errorCode)
+
+* 如果没有开启网络连通性的探测，那么在断网情况下调用[prepareToPlay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html#//api/name/prepareToPlay)方法，SDK上报的错误码为[KSYMPErrorCodeDNSParseFailed](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/errorCode)
