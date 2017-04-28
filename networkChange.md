@@ -30,17 +30,17 @@
 
 #### 4.1 相关方法
 
-* 网络连通性的探测地址，默认为www.kingsoft.com。支持用户自定义，自定义的地址需为真实有效的网络地址；如果设置为nil，则表示不需要开启网络连通性的探测
+* 探测网络连通性使用的地址[networkDetectURL](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/networkDetectURL)，默认为www.kingsoft.com。支持用户自定义，自定义的地址需为真实有效的网络地址；如果设置为nil，则表示不需要开启网络连通性的探测
 ```
 @property (nonatomic, readwrite) NSString* networkDetectURL;
 ```
 
-* 网络连通状态。如果该值为不等于KSYNetworkStatus枚举中的任意值，则表明当前尚未监测到网络状态；或者是networkDetectURL设置为了nil
+* 网络连通状态[networkStatus](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/networkDetectURL)。如果该值为不等于KSYNetworkStatus枚举中的任意值，则表明当前尚未监测到网络状态；或者是networkDetectURL设置为了nil
 ```
 @property (nonatomic, readonly) KSYNetworkStatus networkStatus;
 ```
 
-* [网络连通状态发送变化时发送的通知](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/notification)
+* 网络连通状态发送变化时发送的[通知](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/notification)
 ```
 MPMoviePlayerNetworkStatusChangeNotification
 ```
