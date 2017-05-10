@@ -21,6 +21,8 @@
   
 * 数据加载状态发生改变时发送此通知
 
+该通知表征了当前播放过程中的[卡顿情况](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/loadState)，可以在[卡顿情况wiki](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/loadState)找到更详细的场景说明和计数算法。
+
 #### MPMovieNaturalSizeAvailableNotification
   
 * 第一次检测出视频的宽高或者播放过程中宽高发生改变时发送此通知
