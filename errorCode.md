@@ -33,6 +33,7 @@
 * 当接收到MPMoviePlayerPlaybackDidFinishNotification通知时，可通过userInfo字典中关键字MPMoviePlayerPlaybackDidFinishReasonUserInfoKey查询具体的结束原因。当结束原因为MPMovieFinishReasonPlaybackError时，userInfo字典中的关键字error指明了具体的错误码。
 
 * 如果开启了网络连通性的探测，那在断网的情况下调用[prepareToPlay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html#//api/name/prepareToPlay)方法，SDK上报的错误码为[KSYMPErrorNetworkUnReachable](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/errorCode)；否则上报的错误码为[KSYMPErrorCodeDNSParseFailed](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/errorCode)
+> 由于KSYReachability在某些特殊的网络下存在误判的可能性，因此仅v2.1.1版本会上报KSYMPErrorNetworkUnReachable，其他版本依然上报原来的错误码，用户可通过监听MPMoviePlayerNetworkStatusChangeNotification和networkStatus属性来获取当前网络状况
 
 ### 3. 示例代码
 ```
