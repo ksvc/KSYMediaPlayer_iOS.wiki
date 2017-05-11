@@ -25,7 +25,7 @@
 |KSYMPErrorCodeAudioDecodeFailed|-10015|音频解码失败| |
 |KSYMPErrorCode3xxOverFlow|-10016|多次3xx跳转| |
 |KSYMPErrorInvalidURL|-10050|无效的url|v2.1.0+|
-|KSYMPErrorNetworkUnReachable|-10051|网络不通|v2.1.1+|
+|KSYMPErrorNetworkUnReachable|-10051|网络不通|v2.1.1|
 
 也可以通过参考API文档中[KSYMPErrorCode](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/KSYMPErrorCode.html)定义
 
