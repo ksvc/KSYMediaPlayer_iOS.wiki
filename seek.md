@@ -1,4 +1,9 @@
 ## 播放跳转seek
+[金山云播放SDK][ksymediaplayer]默认支持cache内seek。
+
+比如当前播放时刻为100秒，已经cache了100秒。那么seek点在100至200秒内时，将直接从cache内读取，这样提高了数据利用率。
+
+### 概述
 播放点播文件时可以通过以下方式调整播放进度和位置。当前提供两种seek方式：
 * 普通seek，在指定seek点前寻找关键帧。seek位置和起播位置会有误差，误差最大在一个gop。
 * 精准seek，拖动到哪就从哪开播，但是seek过程略耗时，没有普通seek反应快
@@ -27,3 +32,6 @@ if (_player) {
      [_player seekTo:10 accurate:YES];		//播放进度跳转到10s处
 }
 ```
+
+
+[ksymediaplayer]:https://github.com/ksvc/KSYMediaPlayer_iOS
