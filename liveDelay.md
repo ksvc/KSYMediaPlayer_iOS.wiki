@@ -6,6 +6,8 @@
 ```
 具体参见[bufferTimeMax][bufferTimeMax]。
 
+> 播放过程中支持设置，设置后立即生效
+
 ### 2. 示例代码
 ```
 _player.bufferTimeMax = 5;
