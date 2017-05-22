@@ -27,4 +27,27 @@ _player.bufferTimeMax = 5;
 ### 4. HLS延时说明
 请见[wiki](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/hlsStalledd)，如果HLS播放时没有正确设置[bufferTimeMax][bufferTimeMax]，将导致**严重的观看卡顿**。
 
+### 5. 建议
+#### 5.1 卡顿查询
+直播过程中，需要开发者在播放器上层自己监控播放卡顿情况，如何获取卡顿信息请见[wiki][loadState]。
+
+#### 5.2 卡顿处理
+* 延时扩大阈值
+
+直播观看过程中，如果发现频繁的卡顿(此时观众网络环境比较差，或者下行带宽不足)，建议适量扩大[bufferTimeMax][bufferTimeMax]。
+
+可以设置一个阈值，在一定播放时间内，卡顿系数超过阈值则扩大[bufferTimeMax][bufferTimeMax]。
+
+例如1分钟出现3次(含)以上，则将[bufferTimeMax][bufferTimeMax]增加5秒。
+
+* 关闭延时追赶
+
+如果出现严重的卡顿，则建议关闭延时追赶。此时需要设置一个卡顿率红线，超过红线则关闭追赶。
+```
+_player.bufferTimeMax = 0
+```
+
+
+
+[loadState]:https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/loadState
 [bufferTimeMax]:https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/bufferTimeMax
