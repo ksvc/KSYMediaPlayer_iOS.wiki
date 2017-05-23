@@ -1,6 +1,6 @@
 短视频录制功能也可以理解为录屏功能，可以将当前正在播放的视频（可以包含有UI界面）录制为mp4或flv格式的文件保存到本地。
 
-> 如果不需要录制UI，可以直接获取播放器返回的[原始音视频数据](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/rawData)写入文件，这种方法比较简单，此处不再赘述。本文则重点介绍如何完成含有UI的播放录制功能。
+> 如果不需要录制UI，可以直接获取播放器返回的[原始音视频数据](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/rawData)写入文件。本文则重点介绍如何完成含有UI的播放录制功能。
 
 ### 一、依赖组件
 因为视频录制功能需要音视频的编码和复用功能，而这些功能对于独立的播放SDK并不存在也不需要，所以要使用短视频录制功能，需要集成的SDK为[融合版SDK](https://github.com/ksvc/KSYLive_iOS),使用其中的[KSYGPUPicMixer](http://ksvc.github.io/KSYLive_iOS/doc/html/Classes/KSYGPUPicMixer.html)、[KSYAudioMixer](http://ksvc.github.io/KSYLive_iOS/doc/html/Classes/KSYAudioMixer.html)、[KSYGPUPicOutput](http://ksvc.github.io/KSYLive_iOS/doc/html/Classes/KSYGPUPicOutput.html)等模块  
