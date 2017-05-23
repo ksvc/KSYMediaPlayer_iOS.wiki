@@ -15,3 +15,81 @@
 [@property (nonatomic, copy) KSYPlyVideoDataBlock videoDataBlock](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/videoDataBlock)
 * 音频数据上抛的回调方法  
 [@property (nonatomic, copy) KSYPlyAudioDataBlock audioDataBlock](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/audioDataBlock)
+### KSYAVWriter
+
+
+将音频数据和视频数据写为MP4音视频文件或MP4纯音频文件。
+
+
+#### 1.初始化KSYAVWriter类
+
+将KSYAVWriter类实例化
+
+```	    
+//初始化KSYAVWriter类
+_AVWriter = [[KSYAVWriter alloc]initWithDefaultCfg];
+```
+
+#### 2.设置文件存储路径
+url 为文件在沙盒中的存储路径。
+
+```	    
+//初始化KSYAVWriter类
+_AVWriter = [[KSYAVWriter alloc]initWithDefaultCfg];
+//设置待写入的文件名
+[_AVWriter setUrl:[NSURL URLWithString:[NSString stringWithFormat:@"%@%s", NSHomeDirectory(), "/Documents/PlayerRec.mp4"]]];
+```
+
+#### 3.获取视频源的音视频相关信息
+ 该方法负责将视频源的音视频流等相关信息传递给KSYAVWriter类。KSYMediaInfo 为媒体信息类。
+ 
+```
+-(void)initPlayer
+{
+[_AVWriter setMediaInfo:(KSYMediaInfo *)mediaInfo];
+}
+```
+
+#### 4.开始写入
+该方法负责设置MP4输出文件的码率等一系列音视频相关的参数。
+
+```
+//初始化KSYAVWriter类
+_AVWriter = [[KSYAVWriter alloc]initWithDefaultCfg];
+//设置待写入的文件名
+[_AVWriter setUrl:[NSURL URLWithString:[NSString stringWithFormat:@"%@%s", NSHomeDirectory(), "/Documents/PlayerRec.mp4"]]];
+//开始写入
+[_AVWriter setMediaInfo:_player.mediaInfo];
+[_AVWriter startRecord];
+```
+#### 5.接收视频类型的CMSampleBuffer数据写入输出文件
+负责接收视频类型的CMSampleBuffer数据。
+
+```
+ _player.videoDataBlock = ^(CMSampleBufferRef sampleBuffer){
+ //写入视频sampleBuffer
+ [weakSelf.AVWriter 
+ processVideoSampleBuffer:sampleBuffer];
+ };
+```
+#### 6.接收音频类型的CMSampleBuffer数据写入输出文件
+负责接收音频类型的CMSampleBuffer数据。
+
+```
+_player.audioDataBlock = ^(CMSampleBufferRef sampleBuffer){
+//将上抛的音频数据保存为音频文件
+[weakSelf.AVWriter processAudioSampleBuffer:sampleBuffer];
+};
+```
+#### 7.停止写入音视频数据，按指定路径保存文件
+
+停止写入音视频数据并生成指定文件。
+
+```
+(IBAction)onStopVideo {
+if (_player) {
+  //停止写入
+  [_AVWriter stopRecord];
+    }
+    }
+```
