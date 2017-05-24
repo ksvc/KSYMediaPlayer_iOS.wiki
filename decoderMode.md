@@ -31,6 +31,8 @@ typedef NS_ENUM(NSUInteger, MPMovieVideoDecoderMode) {
 
 5. 在使用VideoToolBox和AVSampleBufferDisplayLayer解码h.264视频格式时，如果无法正确解出视频帧，则会自动切换到软解；
 
+6. **使用AVSampleBufferDisplayLayer解码时，seek时请勿使用精准seek功能**
+
 ### 三、性能及功能对比
 | 性能 | 软解 | VideoToolBox | AVSamleBufferDisplayLayer |
 | :----: | :----: | :----: | :----: |
