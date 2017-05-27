@@ -18,6 +18,7 @@
 * 上抛的音频和视频数据是经过同步处理的
 * 如果希望由上层来进行渲染动作，而不是底层播放器，建议将播放器属性[shouldHideVideo](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/shouldHideVideo)设置为YES，底层则不再进行视频的渲染，不建议采用不绑定view的方式来隐藏画面
 * 如果希望由上层控制音频输出，建议将播放器属性[shouldMute](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/shouldMute)设置为YES
+* 该方法中返回的视频数据，为播放内容中的原始数据，如果内容自带rotate信息，渲染后看到的宽高与原始数据的宽高正好相反，可通过[naturalRotate](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/naturalRotate)获取内容中的rotate信息
       
 ### 三、使用AVFoundation录制原始数据示例
 
