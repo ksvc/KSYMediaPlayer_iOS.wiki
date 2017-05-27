@@ -26,13 +26,13 @@
 
 ## 直播相关
 * [[直播时延控制|liveDelay]]
-* [[reload|reload]]
+* [[reload(播放过程中直播源切换)|reload]]
 * [[开播时间|launchTime]]
 
 ## 点播相关
 * [[使用点播库|vodframework]]
 * [[循环播放|loop]]
-* [[切换视频|oneInstance]]
+* [[切换视频(单实例播放不同URL)|oneInstance]]
 * [[seek|seek]]
 * [[点播续播|continuedPlayOnDemand]]
 * [[视频反交错处理|deinterlace]]
