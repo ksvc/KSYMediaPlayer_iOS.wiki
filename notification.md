@@ -50,6 +50,10 @@
 * networkDetectURL不为nil的情况下，网络状态发生变化时会发送此通知
 * userInfo字典中，关键字MPMoviePlayerLastNetworkStatusUserInfoKey和MPMoviePlayerCurrNetworkStatusUserInfoKey分别指明了网络变化前后的状态，用户可根据产品需求做出相应处理，有关网络切换的更多内容，请参考：[https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/networkChange](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/networkChange)
 
+#### MPMoviePlayerSeekCompleteNotification
+> v2.3.0及以上版本支持
+* [seekTo](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/seekTo:accurate:)动作完成后发送此通知
+
 ### 2. 示例代码
 
 以MPMediaPlaybackIsPreparedToPlayDidChangeNotification通知为例说明注册和去注册的方法，其他通知方法相同。
