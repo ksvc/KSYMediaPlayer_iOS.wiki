@@ -4,7 +4,10 @@
 支持使用一个实例进行多次播放，不需要在每次播放都创建新的播放器实例
 
 #### 使用方法
-1. 停止当前播放时使用[reset](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/reset:)方法，不要使用[stop](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html#//api/name/stop)方法
+1. 当需要停止当前播放行为时，需要调用[reset](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/reset:)方法，不要使用[stop]方法。
+
+> 如果直接调用了[stop][stop]，将实现不了单实例多次播放，需要dealloc当前播放器对象，重新new新的播放器。
+
 2. 调用[setUrl](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/setUrl:)方法设置下一次的播放地址
 3. 调用[prepareToPlay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html#//api/name/prepareToPlay)方法开始播放
 
@@ -33,3 +36,5 @@ url = [NSURL URLWithString:@"rtmp://live.hkstv.hk.lxdns.com/live/hks"];
 [player stop];
 player = nil;
 ```
+
+[stop]:https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html#//api/name/stop
