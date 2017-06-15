@@ -22,12 +22,12 @@
    * [[声音相关|audioSession]]
    * [[超时说明|timeout]]
    * [[网络切换|networkChange]]
+   * [[开播时间|launchTime]]
 
 
 ## 直播相关
 * [[直播时延控制|liveDelay]]
 * [[reload(播放过程中直播源切换)|reload]]
-* [[开播时间|launchTime]]
 
 ## 点播相关
 * [[使用点播库|vodframework]]
