@@ -1,10 +1,15 @@
-### 开播时间
+## 开播时间
 
 ### 1. 描述
-直播时的开播时间是个比较重要的性能指标，在直播APP中一般指的是从点击直播房间，到出现直播画面开始播放的耗时  
+开播时间是个比较重要的性能指标，无论直播或者点播场景，开播都意味着观众的等待耗时。
+
+* 直播APP中一般指的是从点击直播房间，到出现直播画面开始播放的耗时。
+* 点播APP中一般指视频选中到画面渲染出来的耗时。
+
 这里提供如何计算及分析与播放SDK相关的开播时间
 
 ### 2. 开播时间的计算
+
 * 播放SDK提供了MPMoviePlayerFirstVideoFrameRenderedNotification和MPMoviePlayerFirstAudioFrameRenderedNotification两个通知，分别在播放器显示出第一帧画面和播放出第一帧声音时产生，计算首屏时间时需要注册这两个消息的监听，参见[notification](notification)  
 * 在调用[prepareToPlay](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Protocols/KSYMediaPlayback.html#//api/name/prepareToPlay)之前进行一次计时
 * 在监听到MPMoviePlayerFirstVideoFrameRenderedNotification消息之后再次计时
@@ -51,6 +56,6 @@ long connectTime = (long)[(NSNumber *)[meta objectForKey:kKSYPLYHttpConnectTime]
 //http首包数据接收耗时，单位毫秒
 long firstDataTime = (long)[(NSNumber *)[meta objectForKey:kKSYPLYHttpFirstDataTime] integerValue];
 ```
-* 该参数目前只对http协议生效
+* 该参数目前只对http协议生效(直播使用rtmp播放时无法获取以上数据)
 * 这三个参数为网络相关耗时，出现问题是可以通过调整网络解决
 * 这三个参数相加的值会比之前计算的首屏时间稍小，剩余的时间为SDK内部解码渲染的耗时，相对来说耗时较短
