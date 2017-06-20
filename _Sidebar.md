@@ -54,3 +54,5 @@
 
 ## [[DEBUG信息说明|debugInfo]]
 ## [[API接口速查|https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/index.html]]
+## [联系我们](http://www.ksyun.com)
+[![金山云计算](https://raw.githubusercontent.com/wiki/ksvc/KSYLive_iOS/images/qqgroup.jpg)](http://www.ksyun.com)
