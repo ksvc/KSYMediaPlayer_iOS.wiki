@@ -40,13 +40,15 @@
 * [[url列表播放|fileList]]
 
 ## 高级功能
-* [[原始音视频数据获取|rawData]]
-* [[文件格式探测与获取缩略图|prober]]
 * [[动态库|dylib]]
-* [[网络探测|nettracker]]
+* [[原始音视频数据获取|rawData]]
 * [[短视频录制(播放录屏)|playerRecord]]
-* [[悬浮窗|floatWin]]
+* [[动态贴纸集成|https://github.com/ksvc/KSYDiversityLive_iOS/wiki/PlayerAddFaceUnity]]
 * [[音频输出设置|audioOutputSetting]]
+* [[文件格式探测与获取缩略图|prober]]
+* [[网络探测|nettracker]]
+* [[悬浮窗|floatWin]]
+
 
 ## [[常见问题|commonProblems]]
 * [[license和版本|license]]
