@@ -48,7 +48,7 @@
 * [[文件格式探测与获取缩略图|prober]]
 * [[网络探测|nettracker]]
 * [[悬浮窗|floatWin]]
-
+* [[低功耗硬解|lowpowerdecoder]]
 
 ## [[常见问题|commonProblems]]
 * [[license和版本|license]]
