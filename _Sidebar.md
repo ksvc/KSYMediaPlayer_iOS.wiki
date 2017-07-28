@@ -39,6 +39,7 @@
 * [[视频反交错处理|deinterlace]]
 * [[缓冲设置|vodBuffer]]
 * [[url列表播放|fileList]]
+* [[字幕|subtitle]]
 
 ## 高级功能
 * [[动态库|dylib]]
