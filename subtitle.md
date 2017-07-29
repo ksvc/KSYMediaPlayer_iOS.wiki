@@ -31,7 +31,10 @@
 * meta信息中内嵌字幕与外挂字幕的type类型不同，内嵌字幕类型为"subtitle",外挂字幕为"external_timed_text"
 * 可通过`- (NSDictionary *)getMetadata:(MPMovieMetaType)metaType`方法获得当前使用的字幕轨道信息
 * 如果当前播放的是外挂字幕，调用`- (NSDictionary *)getMetadata`方法得到的meta信息中会含有当前播放外挂字幕信息，关闭外挂字幕时调用该方法无此信息
-
+* 字幕轨道切换
+  - 内嵌字幕切换到内嵌字幕：可直接调用`[player setTrackSelected:selectedSubIdx selected:YES]`播放选择的内嵌字幕
+  - 内嵌字幕切换到外挂字幕：可直接调用`[player setExtSubtitleFilePath:subtitleFilePath]`播放选择的外挂字幕
+  - 外挂字幕切换到内嵌字幕：**必须要先调用`[player setTrackSelected:currentSubIdx selected:NO]`关闭当前播放的外挂字幕，再调用`[player setTrackSelected:selectedSubIdx selected:YES]`播放选择的内嵌字幕**
 
 ### 3. 调用示例
 
