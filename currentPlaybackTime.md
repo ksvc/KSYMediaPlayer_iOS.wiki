@@ -1,0 +1,5 @@
+获取播放时间
+
+调用播放器属性currentPlaybackTime获取当前播放时间
+
+_player.currentPlaybackTime;
