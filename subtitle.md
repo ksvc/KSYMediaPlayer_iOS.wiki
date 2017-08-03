@@ -8,17 +8,15 @@
 
 #### 1.1 开启关闭字幕
 
-```
-- (void) setTrackSelected:(NSInteger)trackIndex selected:(BOOL)selected;
-```
+[- (void) setTrackSelected:(NSInteger)trackIndex selected:(BOOL)selected](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/setTrackSelected:selected:)
+
 * trackIndex - 媒体轨道的stream index，字幕的媒体轨道信息可以通过`getMetadata`方法获取
 * selected - 开启/关闭指定媒体轨道
 
 #### 1.2 添加外挂字幕
 
-```
-- (void)setExtSubtitleFilePath:(NSString *)subtitleFilePath;
-```
+[- (void)setExtSubtitleFilePath:(NSString *)subtitleFilePath](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/setExtSubtitleFilePath:)
+
 * subtitleFilePath - 本地字幕文件路径
  
 #### 1.3 字幕回调消息
@@ -29,8 +27,8 @@
 
 * 如果当前播放的是外挂字幕，关闭外挂字幕后，默认不会展示内嵌字幕
 * meta信息中内嵌字幕与外挂字幕的type类型不同，内嵌字幕类型为"subtitle",外挂字幕为"external_timed_text"
-* 可通过`- (NSDictionary *)getMetadata:(MPMovieMetaType)metaType`方法获得当前使用的字幕轨道信息
-* 如果当前播放的是外挂字幕，调用`- (NSDictionary *)getMetadata`方法得到的meta信息中会含有当前播放外挂字幕信息，关闭外挂字幕时调用该方法无此信息
+* 可通过[getMetadata:](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/getMetadata:)方法获得当前使用的字幕轨道信息
+* 如果当前播放的是外挂字幕，调用[getMetadata](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/getMetadata)方法得到的meta信息中会含有当前播放外挂字幕信息，关闭外挂字幕时调用该方法无此信息
 * 字幕轨道切换
   - 内嵌字幕切换到内嵌字幕：可直接调用`[player setTrackSelected:selectedSubIdx selected:YES]`播放选择的内嵌字幕
   - 内嵌字幕切换到外挂字幕：可直接调用`[player setExtSubtitleFilePath:subtitleFilePath]`播放选择的外挂字幕
