@@ -54,6 +54,11 @@
 > v2.3.0及以上版本支持
 * [seekTo](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/seekTo:accurate:)动作完成后发送此通知
 
+#### MPMoviePlayerPlaybackTimedTextNotification
+> v2.5.2及以上版本的点播库支持
+
+* 有字幕需要显示时上报此消息，字幕内容存在于userInfo字典的MPMoviePlayerPlaybackTimedTextUserInfoKey关键字中；字幕展示结束时其内容为空("")。
+
 ### 2. 示例代码
 
 以MPMediaPlaybackIsPreparedToPlayDidChangeNotification通知为例说明注册和去注册的方法，其他通知方法相同。
