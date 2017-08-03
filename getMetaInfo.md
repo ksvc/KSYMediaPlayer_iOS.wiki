@@ -7,11 +7,9 @@
 
 ### 1. 定义
 
-```
-- (NSDictionary *)getMetadata:(MPMovieMetaType)metaType;
-```
+[- (NSDictionary *)getMetadata:(MPMovieMetaType)metaType](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html#//api/name/getMetadata:)
 
-MPMovieMetaType定义如下：
+[MPMovieMetaType](https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Constants/MPMovieMetaType.html)定义如下：
 
 ```
 typedef NS_ENUM(NSInteger, MPMovieMetaType) {
