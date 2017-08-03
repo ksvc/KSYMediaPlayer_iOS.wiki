@@ -56,7 +56,8 @@ _AVWriter.videoBitrate = 48
 demo中录制下来的视频宽高，音频采样率、声道数等编码参数，均使用的是原始音视频编码参数
  
 ```
-[_AVWriter setMediaInfo:(KSYMediaInfo *)mediaInfo];
+[_AVWriter setMeta:[_player getMetadata:MPMovieMetaType_Audio] type:KSYAVWriter_MetaType_Audio];
+[_AVWriter setMeta:[_player getMetadata:MPMovieMetaType_Video] type:KSYAVWriter_MetaType_Video];
 ```
 如果不希望按照原始参数录制，可自行修改KSYAVWriter中的相关配置，并忽略该步骤。
 
