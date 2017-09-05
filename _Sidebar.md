@@ -40,7 +40,7 @@
 * [[缓冲设置|vodBuffer]]
 * [[url列表播放|fileList]]
 * [[字幕|subtitle]]
-* [[获取播放时间|currentPlaybackTime]]
+* [[倍速播放|playRate]]
 
 ## 高级功能
 * [[动态库|dylib]]
