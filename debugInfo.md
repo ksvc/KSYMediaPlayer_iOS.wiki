@@ -146,6 +146,8 @@ float realBitrate = (mflowSize2 - mflowSize1) / (mTime2 - mTime1);
 KSYQosInfo *info = _player.qosInfo;
 ```
 
+**重点说明：如果将shouldEnableKSYStatModule参数设置为NO，获取qosInfo将会返回nil；如果需要该信息，请务必将该参数设置为YES，或者不设置，默认值即为YES**
+
 #### (1) 缓冲时长
 当前缓冲了多少音频时长(单位为毫秒)
 * info.audioBufferTimeLength
