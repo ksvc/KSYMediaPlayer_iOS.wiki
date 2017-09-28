@@ -4,6 +4,7 @@
 
 > v2.5.2及以上的版本可支持该功能
 
+**重点说明：如果将shouldEnableKSYStatModule参数设置为NO，getMetadata的接口将会返回nil；如果需要该信息，请务必将该参数设置为YES，或者不设置，默认值即为YES**
 
 ### 1. 定义
 
