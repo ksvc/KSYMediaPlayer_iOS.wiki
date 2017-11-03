@@ -1,7 +1,7 @@
 ## 快速集成
 **如果项目中已经集成[推流SDK](https://github.com/ksvc/KSYLive_iOS)，因为其中已经包含本SDK，则不需要再单独集成播放SDK，否则会有冲突**  
 ### Step1 集成framework
-将金山云SDK解压后，将framework/live(或framework/live_dy)目录下KSYMediaPlayer.framework复制到项目下，选择需要集成的target，在target->Build Phases->Link Binary With Libraries下，将KSYMediaPlayer.framework添加进去，然后添加另外四个系统库：
+将金山云SDK解压后，将framework/live(或framework/live_dy)目录下KSYMediaPlayer.framework复制到项目下，选择需要集成的target，在target->Build Phases->Link Binary With Libraries下，将KSYMediaPlayer.framework添加进去，然后添加另外四个系统库。如果使用的是动态库（即live_dy或vod_dy目录下的framework）需要将framework添加到target->Build Phases->Embedded Binary下：
 
 * VideoToolbox.framework
 * libstdc++.6.tbd 或者libstdc++.6.dylib
