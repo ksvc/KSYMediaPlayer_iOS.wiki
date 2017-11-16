@@ -54,5 +54,5 @@ typedef NS_ENUM(NSUInteger, MPMovieVideoDecoderMode) {
 
 ### 四、示例代码 
 ```
-_player.shouldUseHWCodec = MPMovieVideoDecoderMode_Hardware;
+_player.videoDecoderMode = MPMovieVideoDecoderMode_Hardware;
 ```
