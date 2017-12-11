@@ -51,6 +51,8 @@ dyld: Library not loaded: @rpath/...
 ```
 运行完成后，即可在../framework/dynamic文件夹中看到KSYMediaPlayer.framework，其中包含了arm64、armv7、armi386、armx86_64四个平台。
 
+> release-libKSYLive.sh脚本的使用方式可参考[这里](https://github.com/ksvc/KSYLive_iOS/wiki/dylib#4-release-libksylivesh使用说明)
+
 ### 5. iOS 7.0 版本上使用
 如果app的Deployment Target是7.0，需要使用动态库时需要把Deployment Target升级到8.0。如果仍然需要维持APP的最低iOS版本7.0，需要做一些额外工作：
 
