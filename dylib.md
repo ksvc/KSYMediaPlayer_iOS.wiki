@@ -70,7 +70,7 @@ dyld: Library not loaded: @rpath/...
 2. 打开libKSYLive.xcodeproj工程
 3. 删除所有target的Build Settings中有关bitcode的配置，如下图所示：
 
-![bitcodeConfig.jpg](images/bitcodeConfig.jpg)
+![bitcodeConfig.png](images/bitcodeConfig.png)
 
 4. 重新配置bitcode，工程的Build Settings中增加自定义配置`BITCODE_GENERATION_MODE`，Debug时为marker，Release时为bitcode，具体示意图如下：
 
