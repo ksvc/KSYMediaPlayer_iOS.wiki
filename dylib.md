@@ -78,4 +78,4 @@ dyld: Library not loaded: @rpath/...
 
 ![bitcodeNewCfg.jpg](images/bitcodeNewCfg.jpg)
 
-5. 配置完成后，回到releaseFramework目录，执行release-libKSYLive.sh脚本，即可在../framework/dynamic下面看到新生成的framework，需要注意的是，脚本生成的framework是含有i386和x86_64两个平台的，需要手动去掉（参考第4点 注意事项）。
+5. 配置完成后，回到releaseFramework目录，执行release-libKSYLive.sh脚本，即可在../framework/dynamic下面看到新生成的framework，需要注意的是，脚本生成的framework是含有i386和x86_64两个平台的，需要手动去掉，参考[第4点](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/dylib#4-注意事项)。
