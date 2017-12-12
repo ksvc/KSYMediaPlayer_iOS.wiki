@@ -23,7 +23,7 @@
 
 ```
 #### 2.2 使用
-请见[prober wiki](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/prober）
+请见[prober wiki][prober wiki]
 
 ### 3. 差异
 * [KSYMoviePlayerController][KSYMoviePlayerController]，只能在播放过程中调用，只能截取当前播放时刻的画面
@@ -33,3 +33,4 @@
 [KSYMediaInfoProber]:https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMediaInfoProber.html
 [KSYMoviePlayerController]:https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMoviePlayerController.html
 [getVideoThumbnailImageAtTime]:https://ksvc.github.io/KSYMediaPlayer_iOS/doc/html/Classes/KSYMediaInfoProber.html#//api/name/getVideoThumbnailImageAtTime:width:height:
+[prober wiki]:https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/prober
