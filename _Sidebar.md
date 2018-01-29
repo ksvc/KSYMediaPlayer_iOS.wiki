@@ -53,6 +53,7 @@
 * [[网络探测|nettracker]]
 * [[悬浮窗|floatWin]]
 * [[低功耗硬解|lowpowerdecoder]]
+* [[消息通道|messagechannel]]
 
 ## [[常见问题|commonProblems]]
 * [[license和版本|license]]
