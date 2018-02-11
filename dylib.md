@@ -53,8 +53,39 @@ dyld: Library not loaded: @rpath/...
 
 > release-libKSYLive.sh脚本的使用方式可参考[这里](https://github.com/ksvc/KSYLive_iOS/wiki/dylib#4-release-libksylivesh使用说明)
 
-**调试支持平台：arm64、armv7、armi386、armx86_64。发布appStore的支持平台为 armv7, arm64**
 
+
+
+
+
+### 5. iOS 7.0 版本上使用
+如果app的Deployment Target是7.0，需要使用动态库时需要把Deployment Target升级到8.0。如果仍然需要维持APP的最低iOS版本7.0，需要做一些额外工作：
+
+1. 使用Weakly Linked
+2. 使用objc_getClass来找到对应的Class后进行调用
+
+> 该方案只能发行越狱版本，提交APPStore后将导致iOS 7.x 版本运行crash。
+
+### 6. Archive时Bitcode报错
+**v2.9.4**及之前的版本，使用动态库打包时，会报bitcode的错误，具体信息如下：
+
+![bitcodeError.jpg](images/bitcodeError.jpg)
+
+相应的解决方案如下：
+
+1. 进入releaseFramework/libKSYLive目录
+2. 打开libKSYLive.xcodeproj工程
+3. 删除所有target的Build Settings中有关bitcode的配置，如下图所示：
+
+![bitcodeConfig.png](images/bitcodeConfig.png)
+
+4. 重新配置bitcode，工程的Build Settings中增加自定义配置`BITCODE_GENERATION_MODE`，Debug时为marker，Release时为bitcode，具体示意图如下：
+
+![bitcodeNewCfg.jpg](images/bitcodeNewCfg.jpg)
+
+5. 配置完成后，回到releaseFramework目录，执行release-libKSYLive.sh脚本，即可在../framework/dynamic下面看到新生成的framework，需要注意的是，脚本生成的framework是含有i386和x86_64两个平台的，需要手动去掉，参考[第4点](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/dylib#4-注意事项)。
+
+### 7. 调试支持平台：arm64、armv7、armi386、armx86_64。发布appStore的支持平台为 armv7, arm64
 按照下面步骤
 
 ![](https://raw.githubusercontent.com/wiki/ksvc/LQA_iOS/images/script.jpg)
@@ -92,31 +123,3 @@ mv "$FRAMEWORK_EXECUTABLE_PATH-merged" "$FRAMEWORK_EXECUTABLE_PATH"
 done
 
 ```
-
-
-### 5. iOS 7.0 版本上使用
-如果app的Deployment Target是7.0，需要使用动态库时需要把Deployment Target升级到8.0。如果仍然需要维持APP的最低iOS版本7.0，需要做一些额外工作：
-
-1. 使用Weakly Linked
-2. 使用objc_getClass来找到对应的Class后进行调用
-
-> 该方案只能发行越狱版本，提交APPStore后将导致iOS 7.x 版本运行crash。
-
-### 6. Archive时Bitcode报错
-**v2.9.4**及之前的版本，使用动态库打包时，会报bitcode的错误，具体信息如下：
-
-![bitcodeError.jpg](images/bitcodeError.jpg)
-
-相应的解决方案如下：
-
-1. 进入releaseFramework/libKSYLive目录
-2. 打开libKSYLive.xcodeproj工程
-3. 删除所有target的Build Settings中有关bitcode的配置，如下图所示：
-
-![bitcodeConfig.png](images/bitcodeConfig.png)
-
-4. 重新配置bitcode，工程的Build Settings中增加自定义配置`BITCODE_GENERATION_MODE`，Debug时为marker，Release时为bitcode，具体示意图如下：
-
-![bitcodeNewCfg.jpg](images/bitcodeNewCfg.jpg)
-
-5. 配置完成后，回到releaseFramework目录，执行release-libKSYLive.sh脚本，即可在../framework/dynamic下面看到新生成的framework，需要注意的是，脚本生成的framework是含有i386和x86_64两个平台的，需要手动去掉，参考[第4点](https://github.com/ksvc/KSYMediaPlayer_iOS/wiki/dylib#4-注意事项)。
