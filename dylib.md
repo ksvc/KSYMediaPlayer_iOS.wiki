@@ -53,6 +53,8 @@ dyld: Library not loaded: @rpath/...
 
 > release-libKSYLive.sh脚本的使用方式可参考[这里](https://github.com/ksvc/KSYLive_iOS/wiki/dylib#4-release-libksylivesh使用说明)
 
+**调试支持平台：arm64、armv7、armi386、armx86_64。发布appStore的支持平台为 armv7, arm64**
+
 按照下面步骤
 
 ![](https://raw.githubusercontent.com/wiki/ksvc/LQA_iOS/images/script.jpg)
@@ -90,7 +92,7 @@ mv "$FRAMEWORK_EXECUTABLE_PATH-merged" "$FRAMEWORK_EXECUTABLE_PATH"
 done
 
 ```
-**调试支持平台：arm64、armv7、armi386、armx86_64。发布appStore的支持平台为 armv7, arm64**
+
 
 ### 5. iOS 7.0 版本上使用
 如果app的Deployment Target是7.0，需要使用动态库时需要把Deployment Target升级到8.0。如果仍然需要维持APP的最低iOS版本7.0，需要做一些额外工作：
